@@ -113,7 +113,7 @@
   },
   "archival_doi": null,
   "registry": {
-    "technical_port": "f8aa136",
+    "technical_port": "f8aa136219c7e2383817090715f4ea9981f68482",
     "native_module_and_wrapper_compilation": "PASS",
     "comparator": "NOT_RUN",
     "entry": null

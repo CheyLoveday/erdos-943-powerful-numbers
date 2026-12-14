@@ -1,83 +1,64 @@
-# Preparation only. Recheck current Palomar schema and replace TEMPLATE fields.
-# Do not submit a conditional proof as unconditional; no native result is asserted.
+# Draft for the separate Palomar wrapper. Resolve project.license against
+# the author's approved licence and complete mechanical review before intake.
 version: v0.4
 project:
-  name: "Erdős 943: subpower representation bound"
-  description: "Lean 4.35.0 proof candidate for the weighted and catalogue statements, using pinned sharp higher abc."
-  authors:
-  - Chey Loveday
-  license: "TEMPLATE: author's selected source licence"
-  responsible_maintainers:
-  - Chey Loveday
+  name: "Erdős 943: subpower representation bounds for powerful numbers"
+  description: >-
+    The number of ordered representations of an integer as a sum of two
+    powerful numbers is subpolynomial. The proof gives a bound uniform over
+    positive integer weights and derives the exact Erdős 943 catalogue
+    formulation. An explicit telescoping construction supplies the large
+    residual estimate using OpenAI's sharp higher abc theorem.
+  authors: [Chey Loveday]
+  responsible_maintainers: [Chey Loveday]
+  license: "PENDING AUTHOR APPROVAL"
 repository:
-  role: thin-wrapper
   substantive_formalization:
-    id: "CheyLoveday/erdos-943-powerful-numbers"
-    revision: "TEMPLATE: verified public proof commit"
+    id: CheyLoveday/erdos-943-powerful-numbers
+    revision: f8aa136219c7e2383817090715f4ea9981f68482
 classification:
-  arxiv:
-  - math.NT
-  msc2020:
-  - "TEMPLATE: select appropriate MSC 2020 classification"
+  arxiv: [math.NT]
 sources:
 - title: "Subpower bounds for weighted sums of two powerful integers via sharp higher abc"
-  authors:
-  - Chey Loveday
-  type: manuscript
+  authors: [Chey Loveday]
+  type: paper
   relationship: formalizes
-  id: "TEMPLATE: frozen DOI or immutable public URL"
-- title: SharpHigherABC
-  authors:
-  - OpenAI
-  type: formalization
+  id: https://github.com/CheyLoveday/erdos-943-powerful-numbers/blob/7042f079b6afd5f857b5edd7ee617745a7888111/docs/proof.md
+- title: "OpenAI's sharp higher abc theorem"
+  authors: [OpenAI]
+  type: other
   relationship: background
-  id: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean
+  id: https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded
+  note: "Supplies the substantive height inequality. The Lean 4.35.0 compatibility patch is recorded in vendor/openai/lean435-port.json."
 - title: Erdős Problem 943
-  type: problem statement
+  type: web discussion
   relationship: background
-  id: https://github.com/google-deepmind/formal-conjectures/blob/b7b272159faa4b783c84eabf44e115fc099cd33c/FormalConjectures/ErdosProblems/943.lean
+  id: https://www.erdosproblems.com/943
+  note: "The exact Lean catalogue formulation comes from Formal Conjectures and counts ordered pairs with natural-number endpoints."
 status:
-  scope: "TEMPLATE: bind exact completed formal coverage and higher-abc discharge"
-  sorry_count: "TEMPLATE: verified nonnegative integer"
-  sorry_in_definitions: "TEMPLATE: verified nonnegative integer"
-  axioms:
-  - "TEMPLATE: actual axiom list from final receipt"
+  scope: "The three aliases cover the weighted theorem, the positive ordered-pair theorem and the exact little-o catalogue conclusion."
+  axioms: [propext, Classical.choice, Quot.sound]
 automation:
   methods:
-  - method: "TEMPLATE: actual human/model workflow"
-    models: []
-    framework: "TEMPLATE: recorded framework"
-    tool_setup: "TEMPLATE: exact execution and disclosure"
-    cost:
-      wall_time: "TEMPLATE: measured or not tracked"
-      spend_usd: "TEMPLATE: actual spend or not tracked"
-      hardware: "TEMPLATE: actual environment"
-    prompting_notes: "TEMPLATE: final author-approved disclosure"
-  spend_usd: "TEMPLATE: actual or not tracked"
-  notes: "TEMPLATE: record human roles and assistance"
+  - method: "Human-directed work with OpenAI coding assistants, Lean elaboration and kernel checks"
+  notes: "The substantive proof uses OpenAI's theorem, vendored with a Lean 4.35.0 compatibility patch. Model and hardware usage are not fully tracked."
 fidelity:
-  divergences: "The catalogue target includes natural-number zero endpoints; the weighted count uses positive coordinates. The explicit bridge is in E943.Catalogue."
+  divergences: "The weighted count uses positive coordinates. The catalogue count includes natural-number zero endpoints. E943.Catalogue proves the required bridge."
 review:
-  status: "Preparation; final proof verification pending"
-  reviewers:
-  - "TEMPLATE: actual reviewers, or none"
-  notes: "Prepared from substantive source baseline 364bec4976ec6477cff6da15b2201efe3b6983e1. Replace with actual verified revision and wrapper checker evidence. Revalidate this draft against the receiving registry's current schema."
+  status: "Challenge and Solution compiled separately on Lean 4.35.0. Comparator and Palomar review pending."
 alignment:
   namespace: E943Submission
   statements:
-  - source: "Weighted theorem"
+  - source: Weighted theorem
     lean: E943Submission.weighted
     module: Solution
-    status: planned
-    note: "Bind native result"
-  - source: "Positive ordered-pair theorem"
+    status: complete
+  - source: Positive ordered-pair theorem
     lean: E943Submission.ordered_powerful_pairs
     module: Solution
-    status: planned
-    note: "Bind native result"
-  - source: "Erdős 943 exact catalogue theorem"
+    status: complete
+  - source: Exact Erdős 943 catalogue theorem
     lean: E943Submission.erdos_943
     module: Solution
-    status: planned
-    note: "Bind native result and endpoint/little-o correspondence"
-acknowledgements: "OpenAI sharp higher abc authors, Formal Conjectures, Lean, Mathlib and checker developers."
+    status: complete
+acknowledgements: "OpenAI, the Formal Conjectures authors, and the Lean, Mathlib and independent checker contributors."

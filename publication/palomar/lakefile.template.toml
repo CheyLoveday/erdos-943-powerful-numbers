@@ -1,4 +1,4 @@
-# Render only after choosing the actual verified public proof revision.
+# Source pin for the separately compiled module-system port.
 name = "e943_palomar"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
@@ -12,7 +12,7 @@ rev = "v4.35.0"
 [[require]]
 name = "erdos943"
 git = "https://github.com/CheyLoveday/erdos-943-powerful-numbers.git"
-rev = "@VERIFIED_PUBLIC_PROOF_SHA@"
+rev = "f8aa136219c7e2383817090715f4ea9981f68482"
 
 [[lean_lib]]
 name = "Challenge"
