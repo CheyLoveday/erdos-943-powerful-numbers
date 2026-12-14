@@ -46,6 +46,18 @@ A local readback reproduced the root-name error. Four compiler-generated private
 
 Same-VM revision `b681a6a918f9a88bbd237ddb056765c3` built `E943.SharpDependency` on Lean 4.35.0. Its readback accepted the type and standard axiom set of `E943.fromOpenAI`. The readback rejected the independent `sharp_higher_abc` witness on raw expression equality. Local inspection showed alpha-equivalent types. The first structural difference was a generated class-instance binder name carrying a different module scope. The local kernel type witness and direct axiom readback passed for both declarations. [odProof RC1 focused readback](https://github.com/CheyLoveday/odproof-public/blob/v0.1.0rc1/src/formal_code/lean/FocusedAxioms.lean)
 
+## Six-checker replay of the frozen proof export
+
+The proof export came from commit `aa956013c7c8d0284a98a9ed975f580e31aa9bd5` built on Lean 4.35.0. Its declaration inventory includes `Erdos943.erdos_943`, `Erdos943.ordered_powerful_pairs`, `Erdos943.weighted`. The uploaded export was 1,102,725,328 bytes and matched SHA-256 `7e0f35583f379d2bd0356c9d53ecc8e434d88e43f10746c1d538368cfb0e2e23`.
+
+The authenticated replay `1bc6d4126aedc24199e0f38963a30d4f` completed with `EXPORT_VERIFIED`. Each checker passed (`leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`). The strict audit accepted the full exported axiom set. The result SHA-256 is `2e742b27df2ad530aee8c4ba8a9d9300987f6eda145ab2a7fd2d8f92d720213b` and the receipt SHA-256 is `2c0938913883999fa38a83d9e876c10ffddf855655f6dc2b8e1e2b5b495366bf`. VM cleanup was confirmed. The independent source comparison remains incomplete from the separate source run.
+
+To make a theorem export after building the pinned project, run
+
+```sh
+lake env leanexport E943 -- Erdos943.erdos_943 Erdos943.ordered_powerful_pairs Erdos943.weighted > e943.ndjson
+```
+
 ## Reproduce the previews
 
 Use Python 3.12 with the released odProof 0.1.0rc1 wheel and its Modal 1.6.4 extra. The published wheel SHA-256 is `5b916a86a4f7390b9149ebb1f1ccd0d6f84f824858e8eb41f9ea547e0c642580`. [Public release](https://github.com/CheyLoveday/odproof-public/releases/tag/v0.1.0rc1) · [Modal SDK 1.6.4](https://pypi.org/project/modal/1.6.4/)
