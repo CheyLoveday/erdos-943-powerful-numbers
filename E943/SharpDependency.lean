@@ -24,6 +24,7 @@ theorem fromOpenAI : RationalSharp := by
     simp only [tupleHeight, Module.finrank_self, Nat.cast_one, div_one]
   have hrad : radical a = rationalRadical a := by
     simp only [radical, rationalRadical, Module.finrank_self, Nat.cast_one, div_one]
+    exact finsum_congr fun _ => by split_ifs <;> rfl
   have hh := hC ℚ ℚ a hsum hne hev hr
   rw [ht, hrad, mul_add, add_assoc] at hh
   exact hh

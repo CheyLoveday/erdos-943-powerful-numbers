@@ -26,6 +26,10 @@ The focused scratch uses independently written declarations to supply exact type
 
 odProof 0.1.0rc1 built `E943.Asymptotics` on Lean 4.35.0 in focused revision `fe1187c093c3153fbef49f419c291948`. The output reported `PASS`, verified remote evidence and confirmed cleanup. The focused result SHA-256 is `a7e5f884e725af417c4ea50502880775c819b67bd9816291d43753516c7596c1`. The build uses the explicit `E943.RationalSharp` input and covers the general weighted deduction with its endpoint allowance. Final unconditional targets and their audits have their own selections.
 
+## Local build
+
+`lake --offline --no-cache build +E943:olean` built the full proof on Lean 4.35.0, including the OpenAI dependency, the rational specialisation and all three unconditional theorems. The OpenAI normalisation uses a pointwise finite-support sum comparison for the radical over the rational numbers.
+
 ## Reproduce the previews
 
 Use Python 3.12 with the released odProof 0.1.0rc1 wheel and its Modal 1.6.4 extra. The published wheel SHA-256 is `5b916a86a4f7390b9149ebb1f1ccd0d6f84f824858e8eb41f9ea547e0c642580`. [Public release](https://github.com/CheyLoveday/odproof-public/releases/tag/v0.1.0rc1) · [Modal SDK 1.6.4](https://pypi.org/project/modal/1.6.4/)
