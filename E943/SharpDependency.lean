@@ -1,5 +1,9 @@
-import E943.SharpInput
-import OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc
+module
+
+public import E943.SharpInput
+public import OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc
+
+@[expose] public section
 
 /-!
 Specialise OpenAI's sharp higher abc theorem at the rational numbers.

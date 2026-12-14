@@ -1,5 +1,9 @@
-import E943.Arithmetic
-import E943.Telescope
+module
+
+public import E943.Arithmetic
+public import E943.Telescope
+
+@[expose] public section
 
 /-! A bound independent of S, D and the two weights. The only invocation of
 sharp higher abc is in large_pool. -/

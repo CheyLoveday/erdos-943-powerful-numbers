@@ -1,4 +1,8 @@
-import E943.Pool
+module
+
+public import E943.Pool
+
+@[expose] public section
 
 /-! Primitive numerators, then the fibres of the common divisor. -/
 noncomputable section

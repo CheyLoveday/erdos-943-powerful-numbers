@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-
 Copyright 2025 The Formal Conjectures Authors.

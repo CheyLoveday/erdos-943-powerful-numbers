@@ -1,4 +1,8 @@
-import E943.Theorems
+module
+
+public import E943.Theorems
+
+@[expose] public section
 
 /-
 Copyright 2025 The Formal Conjectures Authors.

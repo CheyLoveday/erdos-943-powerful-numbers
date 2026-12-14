@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! The exceptional equation is read on the first m+1 coordinates.
     The finite grid has arbitrary repeated choices. -/

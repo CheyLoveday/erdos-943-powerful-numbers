@@ -1,5 +1,9 @@
-import E943.Asymptotics
-import E943.SharpDependency
+module
+
+public import E943.Asymptotics
+public import E943.SharpDependency
+
+@[expose] public section
 
 namespace Erdos943
 

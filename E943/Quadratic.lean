@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! A direct divisor encoding of unit square roots avoids a separate 2-adic case. -/
 noncomputable section

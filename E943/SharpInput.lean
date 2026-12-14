@@ -1,5 +1,9 @@
-import Mathlib.NumberTheory.Height.NumberField
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import Mathlib.NumberTheory.Height.NumberField
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+
+@[expose] public section
 
 /-!
 The form of sharp higher abc used over the rational numbers.

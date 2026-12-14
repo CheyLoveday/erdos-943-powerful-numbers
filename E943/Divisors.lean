@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! The elementary divisor bound, with all constants uniform in n. -/
 noncomputable section

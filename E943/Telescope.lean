@@ -1,5 +1,9 @@
-import E943.Grid
-import E943.Places
+module
+
+public import E943.Grid
+public import E943.Places
+
+@[expose] public section
 
 noncomputable section
 namespace E943

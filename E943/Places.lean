@@ -1,5 +1,9 @@
-import Mathlib
-import E943.SharpInput
+module
+
+public import Mathlib
+public import E943.SharpInput
+
+@[expose] public section
 
 /-! Rational primes are charged at most once, even if several coordinates meet them. -/
 noncomputable section

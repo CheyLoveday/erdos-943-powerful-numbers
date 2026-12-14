@@ -1,5 +1,9 @@
-import E943.Counting
-import E943.Divisors
+module
+
+public import E943.Counting
+public import E943.Divisors
+
+@[expose] public section
 
 noncomputable section
 namespace E943

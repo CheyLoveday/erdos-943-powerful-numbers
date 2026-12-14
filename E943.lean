@@ -1,1 +1,3 @@
-import E943.Catalogue
+module
+
+public import E943.Catalogue

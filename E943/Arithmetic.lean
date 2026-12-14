@@ -1,5 +1,9 @@
-import E943.Quadratic
-import E943.Statement
+module
+
+public import E943.Quadratic
+public import E943.Statement
+
+@[expose] public section
 
 /-! Clear the common factor first. Only primes away from S require a square. -/
 noncomputable section
