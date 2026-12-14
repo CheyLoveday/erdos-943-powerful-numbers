@@ -6,7 +6,7 @@ OpenAI’s theorem `OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc` supplies 
 
 The source snapshot comes from `openai/math` commit `0a7d702ba75db81ba09de7600adeefcd637588c1`, which pins Lean 4.34.1. The repository vendors the 883 Lean modules reached by following the solution module’s source imports. Their bytes and module paths match that commit. The remaining direct imports resolve to the Lean and Mathlib source trees selected here. [Vendored source inventory](../vendor/openai/source-manifest.json) · [OpenAI licence](../vendor/openai/LICENSE) · [Upstream toolchain](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/lean-toolchain)
 
-The vendored library shares this repository’s Lake package and preserves the upstream `autoImplicit = false` option for its modules. The upstream project’s Lake configuration and compatibility patches are outside the traced module imports. This repository’s 4.36.0 source build is pending. Sutherland’s published checks cover the OpenAI theorem in its original project and include verification of exported terms. [Published SharpHigherABC verification](https://math.mit.edu/~drew/abc/#SharpHigherABC)
+The vendored library shares this repository’s Lake package and uses the upstream `autoImplicit = false` option at package level for RC1 intake. The upstream project’s Lake configuration and compatibility patches are outside the traced module imports. This repository’s 4.35.0 source build is pending. Sutherland’s published checks cover the OpenAI theorem in its original project and include verification of exported terms. [Published SharpHigherABC verification](https://math.mit.edu/~drew/abc/#SharpHigherABC)
 
 ## Formal Conjectures statement
 

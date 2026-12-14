@@ -1,60 +1,61 @@
 # Verification record
 
-## Selected source
+## Selected proof
 
-The project pins Lean and Mathlib at 4.36.0. Mathlib’s Git commit is `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The [Lake manifest](../lake-manifest.json) pins its eight transitive Git packages from the [upstream Mathlib manifest](https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/lake-manifest.json), whose SHA-256 is `11887e45895bc6c521059db7957e78e9fd7aec1884e8c931db4a42be6c1af9b5`. The standalone lock was assembled from those package entries using Lake’s inherited-dependency convention. [Lean 4.36.0 notes](https://lean-lang.org/doc/reference/latest/releases/v4.36.0/) · [Lake 4.36.0 reference](https://lean-lang.org/doc/reference/4.36.0/Build-Tools-and-Distribution/Lake/)
+The candidate is the standalone Erdős #943 proof on `codex/lean-4.35.0`. It descends from the 4.36.0 source draft at `065f47bf3db1d0548bc55fde4b3d4d528c3cdb61`. The final interfaces are `Erdos943.weighted`, `Erdos943.ordered_powerful_pairs` and `Erdos943.erdos_943`. The catalogue theorem uses the statement from Formal Conjectures at `b7b272159faa4b783c84eabf44e115fc099cd33c`. See the mathematical scope and correspondence in the proof. [Proof crosswalk](proof.md#lean-crosswalk) · [Catalogue statement and source](sources.md#formal-conjectures-statement)
 
-The final declarations are `Erdos943.ordered_powerful_pairs` and `Erdos943.erdos_943`. The supporting declaration `Erdos943.weighted` states the result uniformly for positive integer weights. See the [proof crosswalk](proof.md#lean-crosswalk).
+The toolchain is Lean 4.35.0 and Mathlib is `56a005855ea17e0b0958f73ec801ae140b0a1679`. The standalone lock has SHA-256 `2a4ac13bb98b4fc2e7eb14b3f55420a1f13aa3b16c05acc7cefd69f0684b756b`. Its eight inherited dependency entries match the Mathlib manifest, whose SHA-256 is `6fcb8417bf0d6056cebf3c9f9bacd4569f21f3b9c571c60649150b9118b55147`. All nine package entries agree with the recorded odProof Mathlib environment. The Lake configuration uses root namespaces and a package-wide `autoImplicit = false` for the RC1 intake. [Standalone lock](../lake-manifest.json) · [Mathlib lock](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/lake-manifest.json) · [Lake 4.35.0 reference](https://lean-lang.org/doc/reference/4.35.0/Build-Tools-and-Distribution/Lake/) · [Environment preparation record](https://github.com/CheyLoveday/odproof/blob/1ac80121b26506520cf8ad4531fff13319819a7b/dev/mathlib-intake-20261117/README.md#trusted-preparation)
 
-## Checks on 14 December 2026
+The Modal archive selector pins `environment.tar.zst` at SHA-256 `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`. Its current availability in the selected workspace and compatibility with the actual worker and Volume remain to be observed. [Input selection](../verification/selection.json)
 
-| Check | Status |
+## Offline checks on 14 December 2026
+
+| Check | Result |
 | --- | --- |
-| Source pins, 883 vendored module hashes and import inventory | Static check passed. Compared 876 module blobs with the pinned GitHub trees and the other seven modules and licence with the pinned raw files. |
-| Availability of 473 direct Mathlib import paths and three Lean import paths | Checked against the pinned source trees |
-| Catalogue theorem signature | Text matches the pinned Formal Conjectures declaration |
-| Sharp higher abc and `E943.fromOpenAI` in the 4.36.0 environment | Pending source build and axiom check |
-| Full proof, exact catalogue bridge, and final axioms | Prepared. Lean check pending. |
-| Boundary examples | The expected counts match direct enumeration. Lean check pending. |
+| Source integrity | All 883 OpenAI modules and the upstream licence match their frozen hashes. The candidate has 898 owned Lean modules. |
+| Import paths | All 474 direct Mathlib imports and three direct Lean imports resolve to files in the selected source trees. |
+| Theorem statements | The source types agree with the focused witnesses and reference transcription. The catalogue type matches its retained source text. |
+| Adverse input tests | Five tests passed, including altered pins, omitted module, modified witness and conditional substitution. |
+| RC1 previews | Dependency, deduction and strict selections packaged offline. The strict selection has 898 candidate and 897 reference modules. Each focused selection adds one scratch to the candidate inventory. |
+| Lean build, elaborated statement matches and axiom readback | Pending for both source roles. |
+| Six checker outcomes, protected comparison and cleanup | Pending hosted verification. |
 
-The branch is a private, uncompiled source draft. Historical verification of OpenAI’s theorem concerns its original project and exported terms. See the [source notes](sources.md#sharp-higher-abc).
+The focused scratch uses independently written declarations to supply exact types. Its witness axioms live in the scratch, which odProof packages only for the corresponding focused selection. The strict project and separate reference both supply theorem bodies. The reference transcribes the counting definitions and final interfaces and gives separate proofs of the final deductions. OpenAI, the rational specialisation and the internal number-theory and counting lemmas are shared source, compiled in distinct project roles. The comparison tests interfaces and protected bodies against the reference. Human mathematical review of the complete argument is pending. [Reference sources](../verification/reference) · [Strict targets and protected definitions](../verification/selection.json)
 
-## Reproduce the source checks
+## Reproduce the previews
 
-From the repository root, use Python 3.11 or later.
-
-```sh
-python3 -I scripts/check_sources.py
-```
-
-## Lean verification after authorisation
-
-Start from a fresh checkout of one commit and keep the committed toolchain and manifest. Save the commit, tool versions, pins, commands, exit codes and complete logs in the verification record for that run.
-
-First check the dependency and rational specialisation on their own. `lake exe cache get` can fetch the Mathlib cache at the manifest pin.
+Use Python 3.12 with the released odProof 0.1.0rc1 wheel and its Modal 1.6.4 extra. The published wheel SHA-256 is `5b916a86a4f7390b9149ebb1f1ccd0d6f84f824858e8eb41f9ea547e0c642580`. [Public release](https://github.com/CheyLoveday/odproof-public/releases/tag/v0.1.0rc1) · [Modal SDK 1.6.4](https://pypi.org/project/modal/1.6.4/)
 
 ```sh
-git rev-parse HEAD
-git status --porcelain=v1
-lean --version
-lake --version
-lake exe cache get
-lake build +E943.SharpDependency:elabArts
-lake env lean check/DependencyAxioms.lean
+python3.12 -m venv "$ODPROOF_VENV"
+. "$ODPROOF_VENV/bin/activate"
+python -m pip install 'odproof[modal] @ https://github.com/CheyLoveday/odproof-public/releases/download/v0.1.0rc1/odproof-0.1.0rc1-py3-none-any.whl#sha256=5b916a86a4f7390b9149ebb1f1ccd0d6f84f824858e8eb41f9ea547e0c642580'
+python -IB scripts/check_sources.py
+python -B -m unittest discover -s tests -v
+python -IB scripts/prepare_odproof.py "$NEW_ODPROOF_PACKET"
 ```
 
-If a substantial port is required, retain the 4.36.0 pin and record the first failing file, declaration and error, the dependency commits and the estimated repair scope. The next commands require a successful dependency check.
+Set `ODPROOF_VENV` to an environment path and `NEW_ODPROOF_PACKET` to a new directory outside the checkout. The preparation script packages the committed `HEAD`, records its commit and tree, stages the reference as the candidate's sibling, and saves three named CLI commands, preview responses and diagnostic files. `inputs.json` binds the preview selection hashes and reference file-inventory hash. The default Modal names are inert placeholders. For later previews use the approved app, immutable image ID and existing Volume with `--modal-app`, `--modal-image` and `--modal-volume`. Reuse the same policy and ledger across packet revisions with `--campaign /path/to/campaign.json`. [Preparation script](../scripts/prepare_odproof.py) · [Public workflow](https://github.com/CheyLoveday/odproof-public/tree/v0.1.0rc1#install-and-preview)
 
-```sh
-lake build
-lake env lean check/Boundaries.lean
-lake env lean check/FinalAxioms.lean
-git status --porcelain=v1
-```
+## Hosted verification after authorisation
 
-Accept verification when the dependency and full builds succeed, the six boundary examples check, the source pins match, and each audited declaration depends only on a subset of `propext`, `Classical.choice` and `Quot.sound`. Record the actual list for each declaration. [Lean proof validation reference](https://lean-lang.org/doc/reference/4.36.0/ValidatingProofs/)
+Confirm access to the selected Modal profile, Lean 4.35.0 Linux image and existing Volume v2. Check the prepared archive’s identity and the reviewed preview for that actual selection. Use the same CLI arguments from the emitted command with `--reviewed-preview STAGE.preview.json --progress-json` in place of `--check-only`. Save progress and keep `RESULT.expected.json` separately. Native candidate execution uses the prepared dependency cache and network isolation. RC1 records the time limit in seconds, memory in MiB and CPU in physical cores. [odProof operator instructions](https://github.com/CheyLoveday/odproof/blob/1ac80121b26506520cf8ad4531fff13319819a7b/docs/MODAL_EXECUTION.md) · [Sandbox API](https://modal.com/docs/sdk/py/latest/Sandbox) · [Volumes](https://modal.com/docs/guide/volumes)
 
-| \(n\) | Positive ordered pairs | Catalogue ordered pairs |
+| Stage | Acceptance | Lease | Modelled reservation |
+| --- | --- | ---: | ---: |
+| Dependency | Build `E943.SharpDependency`. Match the type and audit transitive axioms of `OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc` and `E943.fromOpenAI`. | 4 h | $10.651488 |
+| Deduction | Build `E943`. Match all three final types, audit their transitive axioms and check all boundary examples. | 4 h | $10.651488 |
+| Strict | Build and export the candidate and frozen reference. Require complete coverage, exact interfaces and protected bodies, all six checkers and the full exported-axiom audit. | 8 h | $19.802976 |
+
+Use one `$50` campaign policy across all attempts. The prices use eight physical cores, 48 GiB and $1.50 per launch for other costs. The initial envelope totals $41.105952, leaving $8.894048. Each profile allows 24 GiB of retained native evidence. Before spending, reconcile actual rates, expected storage and transfer, along with committed and settled charges. Quotes describe reservations. Measure the first stages before consuming the strict reservation. [Campaign policy](../verification/campaign.json) · [Focused allocation](../verification/allocation-focused.json) · [Strict allocation](../verification/allocation-strict.json) · [Modal Sandbox pricing](https://modal.com/pricing#modal-sandbox-pricing)
+
+Use the dependency result to decide if the full deduction is ready. For a small port, retain the original upstream file identities and record applied patches with pre- and post-change hashes. Before a substantial port or theorem change, report the first failing file, declaration and diagnostic with the exact pins and estimated scope. For eligible focused failures, RC1's `--keep-for-repair` holds the worker for the remainder of its original lease. Read the selected stage logs, then use `odproof recover RESULT --repair REVIEWED_CHECKOUT` for a source-only revision with the same inventory, locks, witnesses and selection. Leave time for rebuilding. Recover an interrupted submission by its original result identity and use `odproof recover RESULT --stop` to release a held worker when the repair window closes. [Focused repair contract](https://github.com/CheyLoveday/odproof/blob/1ac80121b26506520cf8ad4531fff13319819a7b/docs/MODAL_EXECUTION.md#run-focused-checks-and-repair-on-the-same-vm)
+
+The strict run uses bundled Leanchecker, Leanchecker-paranoid, Lean4Lean, Nanoda, Con-Leche and Con-Ron. Preserve any bundled Nanoda diagnostic and record any permitted replacement as a new reviewed checker selection. Require six completed checker passes on the same candidate export and a strict audit under `propext`, `Classical.choice` and `Quot.sound`. Reacquire and inspect the receipt via `odproof inspect RESULT --request RESULT.expected.json`. Record the exact source, environment, export and evidence hashes, axiom sets, comparison outcome, cleanup and settlement. [Lean proof validation reference](https://lean-lang.org/doc/reference/4.35.0/ValidatingProofs/)
+
+## Boundary examples
+
+| $n$ | Positive ordered pairs | Catalogue ordered pairs |
 | ---: | ---: | ---: |
 | 0 | 0 | 1 |
 | 1 | 0 | 2 |
@@ -63,4 +64,4 @@ Accept verification when the dependency and full builds succeed, the six boundar
 | 8 | 1 | 3 |
 | 9 | 2 | 4 |
 
-The six examples exercise the membership conditions used by the count. The proof of the general bound is in the theorem modules. The 4.36.0 verification target is the standalone proof and its ported catalogue statement.
+The focused deduction checks these six inputs and the direct convolution count at 0 and 9. The general relationship is `E943.sumRep_eq_card`. [Boundary scratch](../check/Boundaries.lean) · [Catalogue bridge](../E943/Catalogue.lean)

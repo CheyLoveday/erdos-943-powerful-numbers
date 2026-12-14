@@ -2,13 +2,13 @@
 
 For every $\varepsilon>0$, the number of ordered pairs of positive powerful integers summing to $n$ is at most $n^\varepsilon$ for all sufficiently large $n$. The deduction also gives a bound uniform in two positive integer weights. It uses OpenAI’s sharp higher abc theorem.
 
-**Verification status · Lean 4.36.0 source prepared. Elaboration and axiom checks are pending.**
+**Verification status · Lean 4.35.0 sources prepared. Three odProof previews passed offline. Lean elaboration, axiom checks and checker replay are pending.**
 
 ## Start here
 
-- [Read the proof](docs/proof.md) for the argument and its mathematical dependencies.
-- [Open the Lean theorems](E943/Theorems.lean) for the positive-pair bound and the weighted result. The [catalogue bridge](E943/Catalogue.lean) derives the exact ported Formal Conjectures statement.
-- [Review the build and verification record](docs/verification.md) for pinned inputs, expected checks and their status.
-- [Read the source and attribution notes](docs/sources.md) for the vendored OpenAI modules, the catalogue definitions and concurrent work.
+- Read the argument and its mathematical dependencies. [Proof](docs/proof.md)
+- Find the weighted theorem and positive ordered-pair bound alongside the exact ported Formal Conjectures conclusion. [Lean theorems](E943/Theorems.lean) · [Catalogue bridge](E943/Catalogue.lean)
+- Reproduce the offline previews and see what each verified stage will cover. [Verification record and runbook](docs/verification.md)
+- Trace the vendored OpenAI theorem, catalogue definitions and concurrent work. [Sources and attribution](docs/sources.md)
 
-The project has one Lean toolchain and one Lake manifest. Its default target `E943` imports the catalogue bridge and the two representation bounds. The dependency can also be checked on its own through `E943.SharpDependency`.
+The project pins Lean and Mathlib 4.35.0. The default target `E943` imports the catalogue bridge and both representation bounds. The dependency can be built on its own through `E943.SharpDependency`.

@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "id": "erdos-943",
+      "requires": [],
+      "module": "E943"
+    },
+    {
+      "id": "theorems-and-boundaries",
+      "requires": [
+        "erdos-943"
+      ],
+      "scratch": "check/Boundaries.lean",
+      "sha256": "3ceb0d100bdbea27ee02ba09ca237d83475166975e2e228529fc43e68e07077b",
+      "axioms": {
+        "Erdos943.weighted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos943.ordered_powerful_pairs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos943.erdos_943": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "Erdos943.weighted": "E943Witness.weighted",
+        "Erdos943.ordered_powerful_pairs": "E943Witness.ordered_powerful_pairs",
+        "Erdos943.erdos_943": "E943Witness.erdos_943"
+      }
+    }
+  ]
+}

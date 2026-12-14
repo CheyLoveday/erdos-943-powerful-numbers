@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "id": "sharp-dependency",
+      "requires": [],
+      "module": "E943.SharpDependency"
+    },
+    {
+      "id": "sharp-axioms",
+      "requires": [
+        "sharp-dependency"
+      ],
+      "scratch": "check/DependencyWitnesses.lean",
+      "sha256": "71ef2f47497b0d4a9ae8ab3f8115ab25924da92f613f731a3626ec5625fbf0c3",
+      "axioms": {
+        "OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "E943.fromOpenAI": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc": "E943Witness.sharp_higher_abc",
+        "E943.fromOpenAI": "E943Witness.fromOpenAI"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "mathlib_environment": "mathlib-preparations/e0bd0089e793424cbd7f3d0d24b7342c@aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4",
+  "targets": [
+    "Erdos943.weighted",
+    "Erdos943.ordered_powerful_pairs",
+    "Erdos943.erdos_943"
+  ],
+  "protected_definitions": [
+    "Nat.Full",
+    "Nat.Powerful",
+    "E943.pairs",
+    "E943.orderedPairs",
+    "E943.cataloguePairs",
+    "Set.indicatorOne",
+    "AdditiveCombinatorics.sumConv",
+    "AdditiveCombinatorics.sumRep",
+    "E943.rationalRadical",
+    "E943.RationalSharp"
+  ]
+}
