@@ -19,7 +19,7 @@ lake env lean check/FinalAxioms.lean
 - [Frozen-export replay receipt](receipt.json) records the six checker outcomes. [Checker results and stream hashes](checkers/results.json) bind individual logs to the receipt. Empty streams are valid for the bundled Nanoda run.
 - [Focused deduction receipt](receipts/focused-deduction.json) records the verified theorem types, axiom sets and boundary scratch result. [Raw axiom stdout](axioms.ndjson) and its [indexed view](axioms.json) preserve the hosted readback.
 - [Elaborated statements](statements.json) come from Lean's local pretty-printer after importing the compiled final module. [The crosswalk](../specification/CROSSWALK.md) explains the quantifiers, weights and zero endpoints.
-- [Strict source receipt](receipts/strict-source-incomplete.json) records an exporter failure before comparison. The comparator outcome remains incomplete.
+- [Strict source receipt](receipts/strict-source-incomplete.json) records the RC1 exporter failure. The isolated hosted source comparison remains incomplete. A targeted local diagnostic using the repaired comparison code matched all three elaborated theorem types and the types and bodies of all ten protected definitions. The comparison retained binder annotations and underlying names while ignoring compiler-generated scopes on binder names.
 - [Export manifest](export-manifest.json) binds the original 1.10 GB NDJSON and its compressed release asset. Verify both SHA-256 values after downloading the asset and decompressing it with zstd. Use the expanded release’s asset list to confirm availability. [GitHub releases](https://github.com/CheyLoveday/erdos-943-powerful-numbers/releases)
 
 To regenerate the theorem export from the selected build:

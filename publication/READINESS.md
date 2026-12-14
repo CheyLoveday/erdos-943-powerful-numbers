@@ -6,7 +6,7 @@ The original GitHub preprint is frozen at [v1.0.0-preprint](https://github.com/C
 | --- | --- |
 | Proof identity | [Source binding](../verification/source-binding.json) records the checked source and the published revision. |
 | Reader edition | [Manuscript and supplement](../paper/BUILD.md), the original visual abstract, eight Lamport-Plus steps and seven exercises. |
-| Formal evidence | [Reproduction record](../verification/REPRODUCING.md) includes the authenticated focused and replay receipts. Independent source comparison remains incomplete. |
+| Formal evidence | [Reproduction record](../verification/REPRODUCING.md) includes the authenticated focused and replay receipts. Local interface comparison passed for all three theorems and ten protected definitions. The isolated hosted source comparison remains incomplete. |
 | Author-side review | [Manuscript review](../paper/REVIEW.md). Specialist human review remains open. |
 | Rights | Component licensing awaits the author's decision. Upstream rights and attributions are in [Sources](../docs/sources.md). |
 | Zenodo | Enable the exact GitHub repository before release. Record the version DOI after the service archives the selected revision and the archive contents are verified. |

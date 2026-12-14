@@ -17,7 +17,7 @@ $$
 
 The case $u=v=1$, with at most two zero-endpoint contributions, yields the exact eventual little-o formulation of [Erdős Problem 943](https://www.erdosproblems.com/943).
 
-The Lean 4.35.0 proof compiles. The hosted focused check passed for the three unconditional theorem interfaces and their transitive axioms. All six odProof checkers and the strict axiom audit passed on the pinned theorem export. Independent source comparison remains incomplete because of an RC1 exporter defect. [Verification evidence](verification/REPRODUCING.md)
+The Lean 4.35.0 proof compiles. The hosted focused check passed for the three unconditional theorem interfaces and their transitive axioms. All six odProof checkers and the strict axiom audit passed on the pinned theorem export. The isolated source comparison remains incomplete after an RC1 exporter failure. A targeted local comparison passed for all three theorem types and ten protected definitions. [Verification evidence](verification/REPRODUCING.md)
 
 ![Visual abstract: reduce powerful-number pairs to a primitive denominator fibre, amplify a large pool into one sharp higher-abc witness, and count the complementary small-coefficient sector by modular slopes.](assets/visual-abstract.svg)
 
