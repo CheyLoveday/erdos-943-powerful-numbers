@@ -40,7 +40,8 @@ status:
   axioms: [propext, Classical.choice, Quot.sound]
 automation:
   methods:
-  - method: "Human-directed work with OpenAI coding assistants, Lean elaboration and kernel checks"
+  - method: agent
+    tool_setup: "Human-directed work with OpenAI coding assistants, Lean elaboration and kernel checks"
   notes: "The substantive proof uses OpenAI's theorem, vendored with a Lean 4.35.0 compatibility patch. Model and hardware usage are not fully tracked."
 fidelity:
   divergences: "The weighted count uses positive coordinates. The catalogue count includes natural-number zero endpoints. E943.Catalogue proves the required bridge."
