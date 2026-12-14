@@ -36,6 +36,16 @@ The separate reference rebuilt all of its own modules against the same pinned de
 
 The complete focused run `f7a100198608063715871bcb6ef7d9f3` verified the unconditional Lean proof at commit `aa956013c7c8d0284a98a9ed975f580e31aa9bd5`. Both focused checks passed. They cover the build, exact types, three transitive axiom sets and all eight boundary examples. An offline `odproof inspect` authenticated the receipt against its expected request. The focused result SHA-256 is `909920bf0fff6fbe43b0d60381a5da51901e419a3941914921267e50b6bf2389`. The source archive SHA-256 is `d25a3059d72374e7ff89daea9832cb4bbeaa24738f0ffa7e5208c846d6e3a724`. Cleanup was confirmed.
 
+## Strict source attempt
+
+The strict source run `b75c9b1aecba518712a7bda0cb5f8033` authenticated a successful candidate build and then stopped in `candidate-export`. Lean 4.35.0 reported `Constant [anonymous] not found in environment`. No checker outcomes or independent source comparison were produced. The authenticated result SHA-256 is `1b953e0a8f369f2d9ca5de8cda6946536df385c0ccab113aba6e885a78fd3f91`. Strict VM cleanup was confirmed.
+
+A local readback reproduced the root-name error. Four compiler-generated private initialisers for the `register_option` declarations in `OAI.NumberTheory.Transcendence.Arith.Scl.Rules` become `Name.anonymous` when the producer converts inventory names to strings and reparses them. The 4.35.0 exporter then looks up that name as a constant. The exporter works on the three final theorem closures. A source comparison requires a producer that preserves the original Lean names. [odProof RC1 inventory producer](https://github.com/CheyLoveday/odproof-public/blob/v0.1.0rc1/src/formal_code/lean/Inventory.lean) · [Lean 4.35.0 exporter](https://github.com/leanprover/lean4/blob/v4.35.0/src/LeanExport/Basic.lean)
+
+## Focused dependency attempt
+
+Same-VM revision `b681a6a918f9a88bbd237ddb056765c3` built `E943.SharpDependency` on Lean 4.35.0. Its readback accepted the type and standard axiom set of `E943.fromOpenAI`. The readback rejected the independent `sharp_higher_abc` witness on raw expression equality. Local inspection showed alpha-equivalent types. The first structural difference was a generated class-instance binder name carrying a different module scope. The local kernel type witness and direct axiom readback passed for both declarations. [odProof RC1 focused readback](https://github.com/CheyLoveday/odproof-public/blob/v0.1.0rc1/src/formal_code/lean/FocusedAxioms.lean)
+
 ## Reproduce the previews
 
 Use Python 3.12 with the released odProof 0.1.0rc1 wheel and its Modal 1.6.4 extra. The published wheel SHA-256 is `5b916a86a4f7390b9149ebb1f1ccd0d6f84f824858e8eb41f9ea547e0c642580`. [Public release](https://github.com/CheyLoveday/odproof-public/releases/tag/v0.1.0rc1) · [Modal SDK 1.6.4](https://pypi.org/project/modal/1.6.4/)
