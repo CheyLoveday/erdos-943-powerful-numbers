@@ -137,14 +137,14 @@ def compHom (X : Cx) [X.Scalar S] (f : R →+* S) : X.Scalar R where
 @[implicit_reducible]
 def scalarEnd (X : Cx) : X.Scalar (End X) where
   inst i := {
-    smul := fun f x => f.f i x
+    smul := fun f x => f.asHom.f i x
     smul_add _ := map_add _
     smul_zero _ := map_zero _
     one_smul _ := rfl
     mul_smul _ _ _ := rfl
     add_smul _ _ _ := rfl
     zero_smul _ := rfl }
-  d_smul _ f _ := f.comm ..
+  d_smul _ f _ := f.asHom.comm ..
 
 /-- Action from a ring hom into cochain endomorphisms. -/
 @[implicit_reducible]
@@ -153,14 +153,14 @@ def Scalar.ofEnd (f : R →+* End X) : X.Scalar R :=
   X.compHom f
 
 def smulEnd (X : Cx) (R : Type*) [Ring R] [X.Scalar R] : R →+* End X where
-  toFun := X.smulMap
-  map_zero' := Hom.ext (fun _ _ => zero_smul _ _)
-  map_add' _ _ := Hom.ext (fun _ _ => add_smul _ _ _)
-  map_one' := Hom.ext (fun _ _ => one_smul _ _)
-  map_mul' _ _ := Hom.ext (fun _ _ => mul_smul _ _ _)
+  toFun r := End.of (X.smulMap r)
+  map_zero' := End.ext (Hom.ext (fun _ _ => zero_smul _ _))
+  map_add' _ _ := End.ext (Hom.ext (fun _ _ => add_smul _ _ _))
+  map_one' := End.ext (Hom.ext (fun _ _ => one_smul _ _))
+  map_mul' _ _ := End.ext (Hom.ext (fun _ _ => mul_smul _ _ _))
 
 @[simp] lemma smulEnd_apply [X.Scalar R] (r : R) :
-    (X.smulEnd R r : X ⟶ₖ X) = X.smulMap r := rfl
+    (X.smulEnd R r).asHom = X.smulMap r := rfl
 
 lemma Scalar.ext {a b : X.Scalar R}
     (h : @Scalar.inst X R _ a = @Scalar.inst X R _ b) : a = b := by

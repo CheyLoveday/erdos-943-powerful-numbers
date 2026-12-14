@@ -30,6 +30,11 @@
       "original_sha256": "63f92fb622ccf4fd6850e4df9cefe4f628c15b4086a9bf8931700152d9320384",
       "ported_sha256": "fcdaa0109826129890dfc488791d8cd0616e8c71f3bbdf16c34fb72b2f171c1c"
     },
+    "OAI/NumberTheory/Transcendence/Geo/Cx/Actions.lean": {
+      "added_imports": [],
+      "original_sha256": "3437b7a1d82ac366bf628c480b9edbe0f98b0236bb281f1b9e8a389d75a053a7",
+      "ported_sha256": "f21ba394b484e1d5570060796e8d945cf89d1da504b8340fcb3a77417dc9f743"
+    },
     "OAI/NumberTheory/Transcendence/Geo/Spectral/Basic.lean": {
       "added_imports": [
         "Mathlib.Topology.WithTopology"
@@ -58,6 +63,11 @@
       ],
       "original_sha256": "e38a3815841f34951389ea1da48e63172bf4af52c1ca744df1889436d532a46a",
       "ported_sha256": "40a8ee11d9b06fa1c4b5a8ac6e96a82e73d93879268327b8ba6ec16e2cbf49a1"
+    },
+    "OAI/NumberTheory/Vojta/Geometry/LogDifferential/Elimination.lean": {
+      "added_imports": [],
+      "original_sha256": "33cb4814343b8dbf6dc17f32126eb79043ff95f915daffc74c505b7511565c83",
+      "ported_sha256": "2630aec84ecf60031b37cd7a89ff7ae690e514717ae853ba3ab9f3fb42b4bdaf"
     }
   },
   "lean": "leanprover/lean4:v4.35.0",
