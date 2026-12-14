@@ -95,7 +95,7 @@ Then $T(n)\le n^{o(n)}$ for $n\ge2$, and the bounds for every positive exponent 
 
 ## Lean crosswalk
 
-The Lean 4.35.0 sources are prepared for odProof. Elaboration and axiom checks are pending.
+Lean 4.35.0 built all three final theorems. The hosted focused run passed the exact type and axiom checks. [Verification record](verification.md)
 
 | Part of the argument | Lean declarations |
 | --- | --- |

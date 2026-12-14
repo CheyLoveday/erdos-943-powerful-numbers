@@ -28,7 +28,13 @@ odProof 0.1.0rc1 built `E943.Asymptotics` on Lean 4.35.0 in focused revision `fe
 
 ## Local build
 
-`lake --offline --no-cache build +E943:olean` built the full proof on Lean 4.35.0, including the OpenAI dependency, the rational specialisation and all three unconditional theorems. The OpenAI normalisation uses a pointwise finite-support sum comparison for the radical over the rational numbers.
+`lake --offline --no-cache build +E943:olean` built the full proof on Lean 4.35.0, including the OpenAI dependency, the rational specialisation and all three unconditional theorems. The rational specialisation proves equality of the radical sums pointwise.
+
+The separate reference rebuilt all of its own modules against the same pinned dependencies. Both roles report only `propext`, `Classical.choice` and `Quot.sound` for all three final theorems. The candidate reports the same set for `sharp_higher_abc` and `E943.fromOpenAI`. The three final theorem types also matched the explicit local Lean witnesses.
+
+## Hosted focused deduction
+
+The complete focused run `f7a100198608063715871bcb6ef7d9f3` verified the unconditional Lean proof at commit `aa956013c7c8d0284a98a9ed975f580e31aa9bd5`. Both focused checks passed. They cover the build, exact types, three transitive axiom sets and all eight boundary examples. An offline `odproof inspect` authenticated the receipt against its expected request. The focused result SHA-256 is `909920bf0fff6fbe43b0d60381a5da51901e419a3941914921267e50b6bf2389`. The source archive SHA-256 is `d25a3059d72374e7ff89daea9832cb4bbeaa24738f0ffa7e5208c846d6e3a724`. Cleanup was confirmed.
 
 ## Reproduce the previews
 
