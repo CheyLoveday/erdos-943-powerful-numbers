@@ -1,6 +1,6 @@
 # Edition history
 
-## v1.1.0-preprint · Expanded edition candidate
+## v1.1.0-preprint · Expanded research edition
 
 Adds the manuscript and supplement PDFs, visual and Lamport-Plus readers, worked examples, the seven reader exercises, and source-bound verification evidence. The expanded edition uses the published proof and the same formal source. The independent source-comparison result is incomplete.
 

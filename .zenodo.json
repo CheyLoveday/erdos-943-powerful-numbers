@@ -1,0 +1,30 @@
+{
+  "title": "Subpower bounds for weighted sums of two powerful integers via sharp higher abc",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Loveday, Chey",
+      "affiliation": "Overdog.ai Ltd, Colchester, England"
+    }
+  ],
+  "description": "Expanded research edition of the Lean 4.35.0 proof of Erdős Problem 943 and its uniform weighted form. It includes the manuscript, supplement, illustrations, Lean source and reproducibility evidence. All six checker runs and the strict axiom audit passed on the pinned theorem export. The isolated hosted source comparison remains incomplete. Newly authored code is Apache-2.0. The original manuscript and illustrations are CC BY 4.0. Individual third-party terms and attributions appear in LICENSE.md and NOTICE.",
+  "keywords": [
+    "powerful numbers",
+    "squarefull numbers",
+    "Erdős Problem 943",
+    "sharp higher abc",
+    "Lean"
+  ],
+  "access_right": "open",
+  "license": "other-open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/CheyLoveday/erdos-943-powerful-numbers/blob/v1.1.0-preprint/paper/MANUSCRIPT.md",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://github.com/CheyLoveday/erdos-943-powerful-numbers/releases/download/v1.1.0-preprint/E943-theorem-export.ndjson.zst",
+      "relation": "hasPart"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Expanded edition readiness
 
-The original GitHub preprint is frozen at [v1.0.0-preprint](https://github.com/CheyLoveday/erdos-943-powerful-numbers/releases/tag/v1.0.0-preprint). The proposed expanded edition is v1.1.0-preprint.
+The original GitHub preprint is frozen at [v1.0.0-preprint](https://github.com/CheyLoveday/erdos-943-powerful-numbers/releases/tag/v1.0.0-preprint). The expanded edition is v1.1.0-preprint.
 
 | Gate | Evidence and status |
 | --- | --- |
@@ -8,6 +8,6 @@ The original GitHub preprint is frozen at [v1.0.0-preprint](https://github.com/C
 | Reader edition | [Manuscript and supplement](../paper/BUILD.md), the original visual abstract, eight Lamport-Plus steps and seven exercises. |
 | Formal evidence | [Reproduction record](../verification/REPRODUCING.md) includes the authenticated focused and replay receipts. Local interface comparison passed for all three theorems and ten protected definitions. The isolated hosted source comparison remains incomplete. |
 | Author-side review | [Manuscript review](../paper/REVIEW.md). Specialist human review remains open. |
-| Rights | Component licensing awaits the author's decision. Upstream rights and attributions are in [Sources](../docs/sources.md). |
-| Zenodo | Enable the exact GitHub repository before release. Record the version DOI after the service archives the selected revision and the archive contents are verified. |
+| Rights | [Component licences](../LICENSE.md) specify the author-approved terms and preserve upstream attributions. |
+| Zenodo | Zenodo integration was enabled before release. The version DOI is issued after this edition is published, so the frozen source omits the DOI. |
 | Palomar and catalogue | The separate module-system port and both wrapper modules compiled in Lean 4.35.0. The local Comparator and con-ron export replays passed. Palomar’s isolated qualification remains open. An accepted Palomar entry is required for the solved-status catalogue update. [Status](palomar/README.md) |

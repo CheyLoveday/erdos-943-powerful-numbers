@@ -1,6 +1,6 @@
 {
   "version": "v1.1.0-preprint",
-  "state": "candidate",
+  "state": "release-payload",
   "first_release_commit": "7042f079b6afd5f857b5edd7ee617745a7888111",
   "verified_proof_commit": "aa956013c7c8d0284a98a9ed975f580e31aa9bd5",
   "artifact_inventory": [
@@ -91,8 +91,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 725,
-      "sha256": "9e8cdcba78761773ad3e0ef7aa31f1b7b64fd8776bcae604f8922a229f618bad"
+      "bytes": 781,
+      "sha256": "a01c62b9ac6beecda1917829e5519c72dc79b556c7cd9cb648c4e991b34a0aba"
     },
     {
       "path": "NOTICE",
@@ -101,8 +101,28 @@
     },
     {
       "path": "PROVENANCE.json",
-      "bytes": 241,
-      "sha256": "7e012a329397ab4802ffc730086f1ce6341002b9df29914de9f793a89f98cb88"
+      "bytes": 247,
+      "sha256": "134becd2668899a77bcdabb97966382faef90fff77343f73e237b39dbb537d3f"
+    },
+    {
+      "path": ".zenodo.json",
+      "bytes": 1357,
+      "sha256": "5f6ac43e8e44ce8b5cb945bfc1e5a41a1c1cdeae67fb53227cc3bcf27031c5ab"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 663,
+      "sha256": "aeec8393af710c1796e854deaa29f7cd086ffc7368bcfc76330ebb2196d93bea"
+    },
+    {
+      "path": "LICENSES/Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
     }
   ],
   "verification": {
