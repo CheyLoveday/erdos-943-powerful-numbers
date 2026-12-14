@@ -2,7 +2,7 @@
 
 For every $\varepsilon>0$, the number of ordered pairs of positive powerful integers summing to $n$ is at most $n^\varepsilon$ for all sufficiently large $n$. The deduction also gives a bound uniform in two positive integer weights. It uses OpenAI’s sharp higher abc theorem.
 
-**Verification status · Lean 4.35.0 sources prepared. Three odProof previews passed offline. Lean elaboration, axiom checks and checker replay are pending.**
+**Verification status · Lean 4.35.0 focused deduction core passed with the sharp inequality as an explicit input. The unconditional theorems require their own build, axiom audit and six-checker replay.**
 
 ## Start here
 

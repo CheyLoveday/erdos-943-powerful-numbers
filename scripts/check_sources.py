@@ -11,6 +11,7 @@ TOOLCHAIN = "leanprover/lean4:v4.35.0"
 MATHLIB = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 LOCK_SHA256 = "2a4ac13bb98b4fc2e7eb14b3f55420a1f13aa3b16c05acc7cefd69f0684b756b"
 OPENAI = "0a7d702ba75db81ba09de7600adeefcd637588c1"
+OPENAI_MANIFEST_SHA256 = "b2a64cfb1baeaa67971c63e81d47b2f9d34ebf730dc6df9faaf20eb0b0814ede"
 SHARP = "OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc"
 SOURCE_MODULES = {
     "Arithmetic", "Asymptotics", "Catalogue", "Counting", "Divisors", "Grid", "Places",
@@ -70,14 +71,43 @@ def check_pins():
 
 def check_vendor():
     base = ROOT / "vendor/openai"
-    record = read_json(base / "source-manifest.json")
+    original = base / "source-manifest.json"
+    require(sha256(original.read_bytes()).hexdigest() == OPENAI_MANIFEST_SHA256,
+            "The original OpenAI source manifest changed")
+    record = read_json(original)
     require(record["commit"] == OPENAI, "Unexpected OpenAI pin")
+    port = read_json(base / "lean435-port.json")
+    require(port["lean"] == TOOLCHAIN and port["upstream_commit"] == OPENAI,
+            "Unexpected OpenAI port pins")
+    patched = port["files"]
+    require(set(patched) <= {row["path"] for row in record["files"] if row["path"].endswith(".lean")},
+            "Port entries must name vendored Lean modules")
+    added_externals = set()
     indexed = record["files"]
     paths = {base / row["path"] for row in indexed}
     actual = set((base / "OAI").rglob("*.lean")) | {base / "LICENSE"}
     require(len(paths) == len(indexed) and paths == actual, "Vendor inventory disagrees")
     for row in indexed:
-        data = (base / row["path"]).read_bytes()
+        name = row["path"]
+        data = (base / name).read_bytes()
+        if name in patched:
+            delta = patched[name]
+            require(delta["original_sha256"] == row["sha256"]
+                    and delta["ported_sha256"] == sha256(data).hexdigest()
+                    and delta["ported_sha256"] != row["sha256"],
+                    f"Wrong reviewed port bytes in {name}")
+            module = ".".join(Path(name).with_suffix("").parts)
+            actual_imports = set(re.findall(
+                r"^(?:(?:public|private|meta) )*import (?:all )?(\S+)",
+                data.decode(), re.M,
+            ))
+            added = set(delta["added_imports"])
+            original_imports = set(record["modules"][module])
+            require(not (original_imports & added) and actual_imports == original_imports | added
+                    and all(item.startswith("Mathlib.") for item in added),
+                    f"Wrong reviewed port imports in {name}")
+            added_externals.update(added)
+            continue
         blob_header = f"blob {len(data)}\0".encode()
         require(len(data) == row["bytes"] and sha256(data).hexdigest() == row["sha256"]
                 and sha1(blob_header + data).hexdigest() == row["git_blob"],
@@ -103,7 +133,8 @@ def check_vendor():
     require(external == set(record["unbundled_direct_imports"])
             and all(name.split(".")[0] in {"Lean", "Mathlib"} for name in external),
             "An import falls outside the pinned Lean and Mathlib sources")
-    print(f"OpenAI source hashes and import inventory match for {len(seen)} modules")
+    print(f"OpenAI source hashes match for {len(seen)} modules, "
+          f"including {len(patched)} ported modules and {len(added_externals)} added direct imports")
 
 
 def signature(path, kind, name):

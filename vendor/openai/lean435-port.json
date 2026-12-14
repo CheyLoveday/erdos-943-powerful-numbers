@@ -1,0 +1,65 @@
+{
+  "files": {
+    "OAI/NumberTheory/ABC/Count/Main.lean": {
+      "added_imports": [],
+      "original_sha256": "652c77f3e8a63f29a8e9f53c6101ef2f8ba5bd8b0650c93671380069d4810590",
+      "ported_sha256": "3251bd0bfc35cd3071a5fc019daa78678fc56a5363b7e9144ac2601379cf0690"
+    },
+    "OAI/NumberTheory/Transcendence/Arith/Gauge/Exact.lean": {
+      "added_imports": [],
+      "original_sha256": "46982d05d4f2b01fb2f58efbeb7a2363db27a830e2c7e40594b6d03933998475",
+      "ported_sha256": "809f8582be63b35da2c58f1dde41a2997fa6b72cd9ef7752184b7e159fb28a3c"
+    },
+    "OAI/NumberTheory/Transcendence/Arith/Local/Basic.lean": {
+      "added_imports": [],
+      "original_sha256": "3cbbb1473425325c9bce99651057f902d668670107636e7e9ef564f96d6387ed",
+      "ported_sha256": "b52fd0612bffcc138f4dfd50bd3123312811d23588afe22136bd46eb95d39aa2"
+    },
+    "OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean": {
+      "added_imports": [],
+      "original_sha256": "b65ad7b0d0d2e70a3ca3b509b42be906c24a6bdd585edf8fa6ae6543a3d88466",
+      "ported_sha256": "730fc707c3e2ec36a8120bc822c5b6e2343e22301c60229f6a166cf3137bf46b"
+    },
+    "OAI/NumberTheory/Transcendence/Arith/Place/Value.lean": {
+      "added_imports": [],
+      "original_sha256": "40d8e81849cbdee1db03efd8caa5c40a86732b0f42f32e228c92f2a51bc37a0b",
+      "ported_sha256": "5d72c2863001819a4d3a6792d7663baab79f34c90152d6df2c33520ffdf0e281"
+    },
+    "OAI/NumberTheory/Transcendence/Deep/CDGA/Ideal.lean": {
+      "added_imports": [],
+      "original_sha256": "63f92fb622ccf4fd6850e4df9cefe4f628c15b4086a9bf8931700152d9320384",
+      "ported_sha256": "fcdaa0109826129890dfc488791d8cd0616e8c71f3bbdf16c34fb72b2f171c1c"
+    },
+    "OAI/NumberTheory/Transcendence/Geo/Spectral/Basic.lean": {
+      "added_imports": [
+        "Mathlib.Topology.WithTopology"
+      ],
+      "original_sha256": "9c97055d29eac4c4170fa79138b42c0fb7374b26f15211f7a1eed55b4048f724",
+      "ported_sha256": "2f577f486591d1460a4a900d71b4cfb70d31836cc96faebeee5c55c6f645fb71"
+    },
+    "OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean": {
+      "added_imports": [],
+      "original_sha256": "37af9012e882e50aaaca37ef143dace2d09027f39a1394dffc9a6ad5c4c0c476",
+      "ported_sha256": "bb449311abee3286231ae44b2743eff1c8af802f2081412439be5f833eb4ca4b"
+    },
+    "OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean": {
+      "added_imports": [],
+      "original_sha256": "c5a942e7b4fdf0542974da12471f459b9d28d77165bd1765cd09fdcd2b120124",
+      "ported_sha256": "f265708cc5903e3c2ba2319fa8a005cb9786f375c551aebe0851d013e1cac827"
+    },
+    "OAI/NumberTheory/Transcendence/Shared/Batcher.lean": {
+      "added_imports": [],
+      "original_sha256": "06ca80c055653917653567290a177cd8b8ed3d0fdf836ec08b50bde19073d533",
+      "ported_sha256": "da05b4015526369d490868c3ba6437078d1984baa32a398a0f6b276b2eb4fb51"
+    },
+    "OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean": {
+      "added_imports": [
+        "Mathlib.Data.Finset.Max"
+      ],
+      "original_sha256": "e38a3815841f34951389ea1da48e63172bf4af52c1ca744df1889436d532a46a",
+      "ported_sha256": "40a8ee11d9b06fa1c4b5a8ac6e96a82e73d93879268327b8ba6ec16e2cbf49a1"
+    }
+  },
+  "lean": "leanprover/lean4:v4.35.0",
+  "upstream_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1"
+}

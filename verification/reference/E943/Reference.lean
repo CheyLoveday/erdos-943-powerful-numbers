@@ -16,7 +16,7 @@ end Set
 namespace AdditiveCombinatorics
 
 def sumConv {R : Type*} [Semiring R] (f g : ℕ → R) (n : ℕ) : R :=
-  (Finset.antidiagonal n).sum (fun p => f p.1 * g p.2)
+  (Finset.HasAntidiagonal.antidiagonal n).sum (fun p => f p.1 * g p.2)
 
 noncomputable def sumRep (A : Set ℕ) : ℕ → ℕ :=
   sumConv (Set.indicatorOne A) (Set.indicatorOne A)
@@ -28,16 +28,21 @@ namespace E943
 open AdditiveCombinatorics Finset
 
 def cataloguePairs (n : ℕ) : Finset (ℕ × ℕ) :=
-  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2) (antidiagonal n)
+  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2) (Finset.HasAntidiagonal.antidiagonal n)
 
 private theorem catalogue_count (n : ℕ) :
     sumRep Nat.Powerful n = (cataloguePairs n).card := by
   classical
-  rw [sumRep, sumConv, cataloguePairs, card_filter]
+  unfold AdditiveCombinatorics.sumRep AdditiveCombinatorics.sumConv
+  rw [cataloguePairs, card_filter]
   apply sum_congr rfl
   intro p _
+  let powerful : Set ℕ := {a | Nat.Powerful a}
+  change Set.indicatorOne powerful p.1 * Set.indicatorOne powerful p.2 = _
+  have h₁ : p.1 ∈ powerful ↔ Nat.Powerful p.1 := Iff.rfl
+  have h₂ : p.2 ∈ powerful ↔ Nat.Powerful p.2 := Iff.rfl
   by_cases ha : Nat.Powerful p.1 <;> by_cases hb : Nat.Powerful p.2 <;>
-    simp [Set.indicatorOne, Set.indicator, Set.mem_def, ha, hb]
+    simp [Set.indicatorOne, Set.indicator, h₁, h₂, ha, hb]
 
 private theorem at_most_two_endpoints (n : ℕ) :
     (sumRep Nat.Powerful n : ℝ) ≤ ((pairs n 1 1).card : ℝ) + 2 := by
@@ -48,7 +53,7 @@ private theorem at_most_two_endpoints (n : ℕ) :
   have hsubset : cataloguePairs n ⊆ orderedPairs n ∪ ends := by
     rintro ⟨a, b⟩ hp
     obtain ⟨hab, ha, hb⟩ := mem_filter.mp hp
-    have hsum : a + b = n := mem_antidiagonal.mp hab
+    have hsum : a + b = n := Finset.HasAntidiagonal.mem_antidiagonal.mp hab
     apply mem_union.mpr
     by_cases hpos : 0 < a ∧ 0 < b
     · exact Or.inl (mem_filter.mpr ⟨hab, hpos.1, hpos.2, ha, hb⟩)

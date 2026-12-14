@@ -3,6 +3,7 @@ module
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork
 public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic
 public import Mathlib.Data.Prod.Lex
+import Mathlib.Data.Finset.Max
 import OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound
 
 /-!

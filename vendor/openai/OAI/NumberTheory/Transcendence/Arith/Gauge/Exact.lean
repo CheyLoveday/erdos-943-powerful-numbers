@@ -106,7 +106,8 @@ private theorem IsGauge.adapt (hg : IsGauge v g) (hi : Injective i) (b : Basis �
     let f : U →ₗ[K] (s → K) := LinearMap.pi fun k => (A.coord (.inl k)).comp i
     have := b.equivFun.symm.finiteDimensional
     have hf : LinearMap.ker f ≠ ⊥ := by
-      apply LinearMap.ker_ne_bot_of_finrank_lt
+      intro hbot
+      apply not_lt_of_ge (LinearMap.finrank_le_finrank_of_injective (LinearMap.ker_eq_bot.mp hbot))
       rw [Module.finrank_pi, Fintype.card_coe, Module.finrank_eq_card_basis b]
       exact Finset.card_lt_univ_of_notMem hj
     obtain ⟨x, hx, hx0⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hf

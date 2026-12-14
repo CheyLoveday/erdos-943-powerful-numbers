@@ -98,7 +98,8 @@ theorem solve {σ ι K : Type*} [Field K] [Fintype ι] {U : Finset (σ →₀ �
   have := Module.Finite.of_basis b
   let T := (LinearMap.pi ℓ).domRestrict (restrictSupport K (U : Set (σ →₀ ℕ)))
   have hker : T.ker ≠ ⊥ := by
-    apply LinearMap.ker_ne_bot_of_finrank_lt
+    intro hbot
+    apply not_lt_of_ge (LinearMap.finrank_le_finrank_of_injective (LinearMap.ker_eq_bot.mp hbot))
     rwa [Module.finrank_fintype_fun_eq_card, Module.finrank_eq_card_basis b,
       Fintype.card_coe]
   obtain ⟨f, hf, hne⟩ := Submodule.exists_mem_ne_zero_of_ne_bot hker

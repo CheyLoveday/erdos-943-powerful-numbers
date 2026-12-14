@@ -6,21 +6,25 @@ The candidate is the standalone Erdős #943 proof on `codex/lean-4.35.0`. It des
 
 The toolchain is Lean 4.35.0 and Mathlib is `56a005855ea17e0b0958f73ec801ae140b0a1679`. The standalone lock has SHA-256 `2a4ac13bb98b4fc2e7eb14b3f55420a1f13aa3b16c05acc7cefd69f0684b756b`. Its eight inherited dependency entries match the Mathlib manifest, whose SHA-256 is `6fcb8417bf0d6056cebf3c9f9bacd4569f21f3b9c571c60649150b9118b55147`. All nine package entries agree with the recorded odProof Mathlib environment. The Lake configuration uses root namespaces and a package-wide `autoImplicit = false` for the RC1 intake. [Standalone lock](../lake-manifest.json) · [Mathlib lock](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/lake-manifest.json) · [Lake 4.35.0 reference](https://lean-lang.org/doc/reference/4.35.0/Build-Tools-and-Distribution/Lake/) · [Environment preparation record](https://github.com/CheyLoveday/odproof/blob/1ac80121b26506520cf8ad4531fff13319819a7b/dev/mathlib-intake-20261117/README.md#trusted-preparation)
 
-The Modal archive selector pins `environment.tar.zst` at SHA-256 `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`. Its current availability in the selected workspace and compatibility with the actual worker and Volume remain to be observed. [Input selection](../verification/selection.json)
+The Modal archive selector pins `environment.tar.zst` at SHA-256 `aae22b4782e2ffe13689e9b57e8772caae150a7022c4394ce23fec09960682d4`. The focused jobs loaded this archive from the selected workspace Volume. [Input selection](../verification/selection.json)
 
 ## Offline checks on 14 December 2026
 
 | Check | Result |
 | --- | --- |
-| Source integrity | All 883 OpenAI modules and the upstream licence match their frozen hashes. The candidate has 898 owned Lean modules. |
-| Import paths | All 474 direct Mathlib imports and three direct Lean imports resolve to files in the selected source trees. |
+| Source integrity | The 883 OpenAI modules and upstream licence match the original inventory and the reviewed 4.35.0 patch manifest. The candidate has 898 owned Lean modules. |
+| Import paths | The original import graph resolves to the selected source trees. The port records two additional direct Mathlib imports in their owning modules. |
 | Theorem statements | The source types agree with the focused witnesses and reference transcription. The catalogue type matches its retained source text. |
-| Adverse input tests | Five tests passed, including altered pins, omitted module, modified witness and conditional substitution. |
+| Adverse input tests | The tests cover altered pins, omitted modules, modified witnesses, changed port bytes and conditional substitution. |
 | RC1 previews | Dependency, deduction and strict selections packaged offline. The strict selection has 898 candidate and 897 reference modules. Each focused selection adds one scratch to the candidate inventory. |
 | Lean build, elaborated statement matches and axiom readback | Pending for both source roles. |
 | Six checker outcomes, protected comparison and cleanup | Pending hosted verification. |
 
 The focused scratch uses independently written declarations to supply exact types. Its witness axioms live in the scratch, which odProof packages only for the corresponding focused selection. The strict project and separate reference both supply theorem bodies. The reference transcribes the counting definitions and final interfaces and gives separate proofs of the final deductions. OpenAI, the rational specialisation and the internal number-theory and counting lemmas are shared source, compiled in distinct project roles. The comparison tests interfaces and protected bodies against the reference. Human mathematical review of the complete argument is pending. [Reference sources](../verification/reference) · [Strict targets and protected definitions](../verification/selection.json)
+
+## Focused deduction core
+
+odProof 0.1.0rc1 built `E943.Asymptotics` on Lean 4.35.0 in focused revision `fe1187c093c3153fbef49f419c291948`. The output reported `PASS`, verified remote evidence and confirmed cleanup. The focused result SHA-256 is `a7e5f884e725af417c4ea50502880775c819b67bd9816291d43753516c7596c1`. The build uses the explicit `E943.RationalSharp` input and covers the general weighted deduction with its endpoint allowance. Final unconditional targets and their audits have their own selections.
 
 ## Reproduce the previews
 

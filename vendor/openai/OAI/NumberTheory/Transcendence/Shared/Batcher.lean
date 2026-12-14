@@ -409,13 +409,14 @@ section Routing
 /-- The comparator partner of an array index in a layer with stride `2^j`. -/
 def partner (j x : ℕ) : ℕ := x ^^^ 2 ^ j
 
-@[simp] theorem partner_partner (j x : ℕ) : partner j (partner j x) = x :=
-  Nat.xor_xor_cancel_right x (2 ^ j)
+@[simp] theorem partner_partner (j x : ℕ) : partner j (partner j x) = x := by
+  simp only [partner, Nat.xor_assoc, Nat.xor_self, Nat.xor_zero]
 
 theorem partner_ne (j x : ℕ) : partner j x ≠ x := by
   intro heq
   have h := congrArg (fun y ↦ x ^^^ y) heq
-  simp [partner] at h
+  simp only [partner, ← Nat.xor_assoc, Nat.xor_self, Nat.zero_xor] at h
+  exact (pow_ne_zero _ (by decide : (2 : ℕ) ≠ 0)) h
 
 /-- A comparator partner is a valid position in the same power-of-two array. -/
 theorem partner_lt {b j x : ℕ} (hx : x < 2 ^ b) (hj : j < b) : partner j x < 2 ^ b :=

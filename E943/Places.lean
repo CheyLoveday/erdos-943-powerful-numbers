@@ -110,6 +110,6 @@ theorem coordinate_le_height {ι : Type} [Fintype ι] [Nonempty ι]
   have hh : ((z i).natAbs : ℤ) ≤ ⨆ k, |z k| := by
     rw [Int.natCast_natAbs]
     exact le_ciSup (Set.finite_range (fun k => |z k|)).bddAbove i
-  exact_mod_cast hh
+  simpa only [Int.cast_natCast] using (Int.cast_le (R := ℝ)).mpr hh
 
 end E943

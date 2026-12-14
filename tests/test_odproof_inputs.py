@@ -55,6 +55,14 @@ class OdProofInputTests(unittest.TestCase):
         path.write_text(json.dumps(lock), encoding="utf-8")
         self.assert_source_rejection("The pinned Lake manifest changed")
 
+    def test_modified_reviewed_vendor_source(self):
+        manifest = self.project / "vendor/openai/lean435-port.json"
+        port = json.loads(manifest.read_bytes())
+        name = next(iter(port["files"]))
+        path = manifest.parent / name
+        path.write_bytes(path.read_bytes() + b"\n")
+        self.assert_source_rejection(f"Wrong reviewed port bytes in {name}")
+
     def test_require_disagrees_with_manifest(self):
         lakefile = self.project / "lakefile.toml"
         lakefile.write_text(

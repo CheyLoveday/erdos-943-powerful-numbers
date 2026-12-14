@@ -30,7 +30,7 @@ def pairs (n u v : ℕ) : Finset (ℕ × ℕ) :=
 
 /-- The ordered representations of `n` as a sum of two positive powerful numbers. -/
 def orderedPairs (n : ℕ) : Finset (ℕ × ℕ) :=
-  (Finset.antidiagonal n).filter fun p =>
+  (Finset.HasAntidiagonal.antidiagonal n).filter fun p =>
     0 < p.1 ∧ 0 < p.2 ∧ Nat.Powerful p.1 ∧ Nat.Powerful p.2
 
 theorem orderedPairs_eq_pairs (n : ℕ) : orderedPairs n = pairs n 1 1 := by
@@ -40,7 +40,7 @@ theorem orderedPairs_eq_pairs (n : ℕ) : orderedPairs n = pairs n 1 1 := by
   constructor
   · intro h
     obtain ⟨hab, ha, hb, hPa, hPb⟩ := Finset.mem_filter.mp h
-    have hsum : a + b = n := Finset.mem_antidiagonal.mp hab
+    have hsum : a + b = n := Finset.HasAntidiagonal.mem_antidiagonal.mp hab
     refine Finset.mem_filter.mpr ⟨Finset.mem_product.mpr ⟨?_, ?_⟩,
       hPa, hPb, by simpa only [one_mul] using hsum⟩
     · exact Finset.mem_Icc.mpr ⟨ha, by omega⟩
@@ -49,7 +49,7 @@ theorem orderedPairs_eq_pairs (n : ℕ) : orderedPairs n = pairs n 1 1 := by
     obtain ⟨hm, hPa, hPb, hn⟩ := Finset.mem_filter.mp h
     obtain ⟨ha, hb⟩ := Finset.mem_product.mp hm
     have hsum : a + b = n := by simpa only [one_mul] using hn
-    exact Finset.mem_filter.mpr ⟨Finset.mem_antidiagonal.mpr hsum,
+    exact Finset.mem_filter.mpr ⟨Finset.HasAntidiagonal.mem_antidiagonal.mpr hsum,
       (Finset.mem_Icc.mp ha).1, (Finset.mem_Icc.mp hb).1, hPa, hPb⟩
 
 end E943

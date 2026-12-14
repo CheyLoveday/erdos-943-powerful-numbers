@@ -28,12 +28,12 @@ def pairs (n u v : ℕ) : Finset (ℕ × ℕ) :=
 /-- Count the positive powerful points on the ordered antidiagonal. -/
 def orderedPairs (n : ℕ) : Finset (ℕ × ℕ) :=
   Finset.filter (fun p => 0 < p.1 ∧ 0 < p.2 ∧ Nat.Powerful p.1 ∧ Nat.Powerful p.2)
-    (Finset.antidiagonal n)
+    (Finset.HasAntidiagonal.antidiagonal n)
 
 theorem orderedPairs_eq_pairs (n : ℕ) : orderedPairs n = pairs n 1 1 := by
   ext p
   rcases p with ⟨a, b⟩
-  simp only [orderedPairs, pairs, Finset.mem_filter, Finset.mem_antidiagonal,
+  simp only [orderedPairs, pairs, Finset.mem_filter, Finset.HasAntidiagonal.mem_antidiagonal,
     Finset.mem_product, Finset.mem_Icc, one_mul]
   constructor
   · rintro ⟨hs, ha, hb, hPa, hPb⟩

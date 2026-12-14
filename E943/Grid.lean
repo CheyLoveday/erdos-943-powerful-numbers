@@ -48,7 +48,15 @@ private theorem generic_point (P : MvPolynomial (Fin (m+1)) ℚ) (hp : P ≠ 0) 
     have hu : eval u G = 1 := by
       rw [he]
       refine prod_eq_one fun k _ => ?_
-      simp [residue, u, entry]
+      have hz (j : ℕ) : entry (fun i : Fin m => u i.succ) j = 0 := by
+        unfold entry
+        split
+        · rename_i hj
+          change u ((⟨j, hj⟩ : Fin m).succ) = 0
+          exact Fin.cons_succ (α := fun _ => ℚ) (-1) (fun _ => 0) ⟨j, hj⟩
+        · rfl
+      rw [residue]
+      simp only [hz, sum_const_zero, sub_zero, u, Fin.cons_zero, neg_neg]
     intro h
     simp [h] at hu
   obtain ⟨y, hy⟩ : ∃ y, eval y (P * G) ≠ 0 := by
@@ -68,7 +76,7 @@ private theorem chart_hits (y : Fin (m+1) → ℚ) (hy : ∀ k ≤ m, residue y 
     induction k with
     | zero => simp [pref, residue]
     | succ k ih =>
-      rw [pref_succ, ← mul_assoc, ih (by omega), entry, dif_pos hk]
+      rw [pref_succ, ← mul_assoc, ih (by omega), entry, dite_eq_left (show k < m by omega)]
       change residue y k * (residue y (k+1) / residue y k) = _
       exact mul_div_cancel₀ _ (hy k (by omega))
   refine ⟨x, ?_⟩

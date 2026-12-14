@@ -14,7 +14,7 @@ def initial (D : ℕ) (a : Fin m → ℕ) : Fin (m+1) → ℤ :=
   Fin.cons (-(D : ℤ)^m) (fun i : Fin m => (middle D a i.val : ℤ))
 
 def chain (D : ℕ) (a : Fin m → ℕ) : Fin (m+1+1) → ℤ :=
-  Fin.snoc (initial D a) (pref a m : ℤ)
+  Fin.snoc (initial D a) ((pref a m : ℕ) : ℤ)
 
 theorem pref_pos {a : Fin m → ℕ} (ha : ∀ i, 0 < a i) {k : ℕ} (hk : k ≤ m) :
     0 < pref a k := by
@@ -38,7 +38,8 @@ theorem chain_sum {D : ℕ} {a : Fin m → ℕ} (ha : ∀ i, a i < D) :
     | succ k ih =>
       have he : entry a k < D := by
         simpa [entry, show k < m from hk] using ha ⟨k,hk⟩
-      rw [sum_range_succ, add_assoc, middle D a k, pref_succ a k]
+      rw [sum_range_succ, add_assoc, pref_succ a k]
+      rw [show middle D a k = D ^ (m - (k+1)) * (D - entry a k) * pref a k from rfl]
       have hstep :
           D ^ (m - (k+1)) * (D - entry a k) * pref a k +
             D ^ (m - (k+1)) * (pref a k * entry a k) =
@@ -50,7 +51,7 @@ theorem chain_sum {D : ℕ} {a : Fin m → ℕ} (ha : ∀ i, a i < D) :
       rw [hstep, ih (by omega)]
   have he := telescopes m le_rfl
   rw [Nat.sub_self, pow_zero, one_mul] at he
-  have hi : (∑ j ∈ range m, (middle D a j : ℤ)) + (pref a m : ℤ) = (D : ℤ)^m := by
+  have hi : (∑ j ∈ range m, (middle D a j : ℤ)) + ((pref a m : ℕ) : ℤ) = (D : ℤ)^m := by
     exact_mod_cast he
   rw [Fin.sum_univ_castSucc]
   simp only [chain, Fin.snoc_castSucc, Fin.snoc_last]
@@ -78,7 +79,7 @@ theorem chain_coordinates {D : ℕ} (hd : 0 < D) {a : Fin m → ℕ} (ha : ∀ i
       fun i => (D : ℚ)^m * chart (fun j => (a j : ℚ) / D) i := by
   have hdq : (D : ℚ) ≠ 0 := by positivity
   have hp (k : ℕ) (hk : k ≤ m) :
-      pref (fun j => (a j : ℚ) / D) k = (pref a k : ℚ) / (D : ℚ)^k := by
+      pref (fun j => (a j : ℚ) / D) k = ((pref a k : ℕ) : ℚ) / (D : ℚ)^k := by
     induction k with
     | zero => simp [pref]
     | succ k ih =>
@@ -91,7 +92,8 @@ theorem chain_coordinates {D : ℕ} (hd : 0 < D) {a : Fin m → ℕ} (ha : ∀ i
   | zero => simp [initial, chart]
   | succ i =>
     simp only [initial, Fin.cons_succ, chart, hp i.val i.isLt.le, middle, entry_val,
-      Int.cast_natCast, Nat.cast_mul, Nat.cast_pow, Nat.cast_sub (ha i).le]
+      Int.cast_mul, Int.cast_pow, Int.cast_sub, Int.cast_natCast,
+      Nat.cast_mul, Nat.cast_pow, Nat.cast_sub (ha i).le]
     have he : (D : ℚ)^m = (D : ℚ)^(m-(i.val+1)) * (D : ℚ)^i.val * D := by
       rw [← pow_add, ← pow_succ, show m - (i.val+1) + i.val + 1 = m by omega]
     rw [he]

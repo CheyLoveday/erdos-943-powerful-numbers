@@ -39,7 +39,7 @@ instance : SetLike A.DGIdeal A where
   coe I := I.carrier
   coe_injective := fun _ _ h => inj (SetLike.coe_injective h)
 
-instance : PartialOrder A.DGIdeal := .ofSetLike _ _
+instance : PartialOrder A.DGIdeal := .ofSetLike A.DGIdeal
 
 instance : AddSubgroupClass A.DGIdeal A where
   zero_mem I := I.zero_mem'
