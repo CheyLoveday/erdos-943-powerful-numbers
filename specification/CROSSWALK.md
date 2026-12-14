@@ -40,3 +40,5 @@ The count definitions and the rational higher-abc interface are among the ten pr
 - Six successful checker executions would concern the exact selected export and declarations. Offline previews are not checker successes.
 
 The [verification record](../docs/verification.md) is the authority for observed native outcomes.
+
+For expanded, independently checkable ordinary proof leaves see [Lamport-Plus L1–L8](../paper/LAMPORT_PLUS.md); for the source module reading order and verification boundaries see [Lean reading guide](../verification/READING.md).

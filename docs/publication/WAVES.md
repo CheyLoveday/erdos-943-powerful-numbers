@@ -4,6 +4,8 @@
 
 **Input:** candidate [364bec4976ec6477cff6da15b2201efe3b6983e1](https://github.com/CheyLoveday/erdos-943-powerful-numbers/commit/364bec4976ec6477cff6da15b2201efe3b6983e1). Three RC1 offline previews and five adverse input tests are repository-reported passed. Native Lean verification is pending. The separate publication branch adds documentation and finite controls, not proof-source edits. Original preview artifacts must remain attached to their actual source revision.
 
+The [full task register](TASKS.md) gives bounded actions, owned outputs and acceptance conditions for each wave. [Controller issue #1](https://github.com/CheyLoveday/erdos-943-powerful-numbers/issues/1) tracks the actual evidence; [readiness checklist](../../publication/READINESS.md) separates preparation from a completed release.
+
 ## Dependency order
 
 ~~~mermaid
@@ -65,6 +67,8 @@ Ceiling: $50. Reconcile actual prices, storage/transfer, settled and reserved ch
 - Keep one mathematical source body in [docs/proof.md](../proof.md), one generated [manuscript](../../paper/MANUSCRIPT.md), one supplement and one authoritative [native verification record](../verification.md). No separate theorem registry.
 
 ## What is actually prepared
+
+The [human-readable explanation](../../paper/EXPLAINED.md), [complete Lamport-Plus proof](../../paper/LAMPORT_PLUS.md), [reader reconstruction exercises](../../paper/READER_CHECK.md) and [Lean source reading guide](../../verification/READING.md) supplement the original canonical proof and the existing verification selection.
 
 [Visual README](../../README.md), [visual abstract](../../paper/VISUAL_ABSTRACT.md), [paper build](../../paper/BUILD.md), [correspondence](../../specification/CROSSWALK.md), [finite replay](../../certificates/README.md), and [release contract](../../publication/RELEASE.md) are prepared on the publication branch. Final PDFs, native odManuscript inspection, real licence decisions, final manifests, hosted Lean receipts, release/DOI and registry actions remain open. No old evidence has been promoted. The existing proof branch, source inputs and budget remain unchanged.
 

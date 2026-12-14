@@ -27,13 +27,13 @@ The case $u=v=1$, with at most two zero-endpoint contributions, yields the exact
 
 | Reader | Route |
 | --- | --- |
-| Mathematics | [Draft manuscript](paper/MANUSCRIPT.md) · [canonical proof](docs/proof.md) |
-| Understand the mechanism | [Worked visual abstract](paper/VISUAL_ABSTRACT.md) · [proof map and exact theorem crosswalk](specification/CROSSWALK.md) |
-| Lean formalisation | [Weighted and unweighted theorems](E943/Theorems.lean) · [catalogue bridge](E943/Catalogue.lean) |
+| Mathematics | [Draft manuscript](paper/MANUSCRIPT.md) · [complete Lamport-Plus proof](paper/LAMPORT_PLUS.md) · [canonical proof](docs/proof.md) |
+| Understand the mechanism | [Human-readable explanation](paper/EXPLAINED.md) · [worked visual abstract](paper/VISUAL_ABSTRACT.md) · [reconstruction exercises](paper/READER_CHECK.md) |
+| Lean formalisation | [Lean reading guide](verification/READING.md) · [weighted and unweighted theorems](E943/Theorems.lean) · [catalogue bridge](E943/Catalogue.lean) · [exact crosswalk](specification/CROSSWALK.md) |
 | Reproducibility | [Supplement](paper/SUPPLEMENT.md) · [finite replay](certificates/README.md) · [manuscript build](paper/BUILD.md) |
 | Formal assurance | [Verification runbook](docs/verification.md) · [protected selection](verification/selection.json) |
 | Attribution and provenance | [Sources](docs/sources.md) · [draft citation](CITATION.cff) · [release and rights contract](publication/RELEASE.md) |
-| Maintainer | [Dependency-ordered publication waves](docs/publication/WAVES.md) |
+| Maintainer | [Dependency-ordered waves](docs/publication/WAVES.md) · [full task register](docs/publication/TASKS.md) · [readiness checklist](publication/READINESS.md) |
 
 ## Proof architecture
 

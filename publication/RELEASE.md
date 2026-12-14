@@ -8,6 +8,8 @@ Confirm author name, affiliation/contact and AI assistance disclosure. The propo
 
 ## Edition freeze
 
+Use the [full task register](../docs/publication/TASKS.md) and [owner readiness checklist](READINESS.md). The [Lamport-Plus companion](../paper/LAMPORT_PLUS.md), [reader guide](../paper/EXPLAINED.md) and [Lean reading guide](../verification/READING.md) belong to the intended reader payload.
+
 Adopt the publication strengths of A343099 (separate paper, target, replay and assurance), E365 Paper III (source and evidence binding, immutable edition), and E364 Shifted Squares (ordinary proof / formal scope / computation separation). Keep the existing root Lake package and protected reference intact.
 
 Before tagging a verified edition:
