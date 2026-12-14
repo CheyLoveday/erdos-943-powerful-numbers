@@ -39,7 +39,7 @@ Output: dependency receipt and exact disposition. Modelled reservation $10.65148
 | P3.2 | P3.1, V2/V3 results | Release metadata and clean public evidence | Version, citation and Zenodo metadata agree; no unsupported DOI or success. Remove private operation-only material from intended public payload. |
 | P3.3 | P2/P3 and actual final proof | Publication provenance | Exact source-to-reader-to-PDF binding and source-to-receipt mapping. Publication commit is not relabelled as the proof run's commit. |
 
-P1 is prepared on the private publication branch. P2.2 has a scoped draft pass: the aligned article and supplement were rendered locally and inspected, with exact inputs and output identities in [RENDER_RECORD.md](../../paper/RENDER_RECORD.md). Final release rerender and edition qualification remain pending. The [Palomar adapter templates](../../publication/palomar/README.md) are prepared, not compiled. Final P2/P3 acceptance needs actual native results where the text makes formal claims, and author's review/rights decisions.
+P1 is prepared on the private publication branch. P2.2 has a scoped draft pass: the aligned article and supplement were rendered locally and inspected, with exact inputs and output identities in [RENDER_RECORD.md](../../paper/RENDER_RECORD.md). Final release rerender and edition qualification remain pending. P2.3 has a [source-anchored model-assisted preparation review](../../paper/REVIEW.md); independent specialist review remains pending. The [Palomar adapter templates](../../publication/palomar/README.md) are prepared, not compiled. Final P2/P3 acceptance needs actual native results where the text makes formal claims, and author's review/rights decisions.
 
 ## W2 — Complete deduction (V2, issue #3)
 

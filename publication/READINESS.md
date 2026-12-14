@@ -10,7 +10,7 @@ This is an author-side release checklist, not a completed verification report. T
 | Source-scope controls | [Finite replay](../certificates/README.md), source checks, generated manuscript match | Historical and preparation evidence; final release recheck pending |
 | Native dependency and final proof | [Verification runbook](../docs/verification.md), actual focused receipts | Pending |
 | Strict assurance | Actual protected comparison, export-wide permitted axioms, all six checker outcomes | Pending |
-| Mathematical review | Source-anchored review, corrected findings, actual review scope and independence | Author/specialist review pending |
+| Mathematical review | [Source-anchored preparation review](../paper/REVIEW.md), corrected findings, actual review scope and independence | Preparation review recorded; author/specialist review pending |
 | Document inspection | Native odManuscript result on the actual main/supplement edition, or explicitly accepted limitation | Pending |
 | Rights and author metadata | Approved original-work licence and preserved third-party rights, contact/affiliation, AI disclosure | Pending |
 | Public payload | Clean public files/history, immutable edition/provenance record and SHA-256 inventory | Pending |

@@ -32,7 +32,7 @@ The case $u=v=1$, with at most two zero-endpoint contributions, yields the exact
 | Lean formalisation | [Lean reading guide](verification/READING.md) · [weighted and unweighted theorems](E943/Theorems.lean) · [catalogue bridge](E943/Catalogue.lean) · [exact crosswalk](specification/CROSSWALK.md) |
 | Reproducibility | [Supplement](paper/SUPPLEMENT.md) · [finite replay](certificates/README.md) · [manuscript build](paper/BUILD.md) · [observed draft render](paper/RENDER_RECORD.md) |
 | Formal assurance | [Verification runbook](docs/verification.md) · [protected selection](verification/selection.json) |
-| Attribution and provenance | [Sources](docs/sources.md) · [draft citation](CITATION.cff) · [release and rights contract](publication/RELEASE.md) · [Palomar adapter preparation](publication/palomar/README.md) |
+| Attribution and provenance | [Sources](docs/sources.md) · [draft citation](CITATION.cff) · [release and rights contract](publication/RELEASE.md) · [preparation review](paper/REVIEW.md) · [Palomar adapter preparation](publication/palomar/README.md) |
 | Maintainer | [Dependency-ordered waves](docs/publication/WAVES.md) · [full task register](docs/publication/TASKS.md) · [readiness checklist](publication/READINESS.md) |
 
 ## Proof architecture

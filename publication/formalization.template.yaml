@@ -9,6 +9,11 @@ project:
   license: "TEMPLATE: author's selected source licence"
   responsible_maintainers:
   - Chey Loveday
+repository:
+  role: thin-wrapper
+  substantive_formalization:
+    id: "CheyLoveday/erdos-943-powerful-numbers"
+    revision: "TEMPLATE: verified public proof commit"
 classification:
   arxiv:
   - math.NT
@@ -56,23 +61,23 @@ review:
   status: "Preparation; final proof verification pending"
   reviewers:
   - "TEMPLATE: actual reviewers, or none"
-  notes: "Source baseline 364bec4976ec6477cff6da15b2201efe3b6983e1; preserve actual checker evidence."
+  notes: "Prepared from substantive source baseline 364bec4976ec6477cff6da15b2201efe3b6983e1. Replace with actual verified revision and wrapper checker evidence. Revalidate this draft against the receiving registry's current schema."
 alignment:
-  namespace: Erdos943
+  namespace: E943Submission
   statements:
   - source: "Weighted theorem"
-    lean: Erdos943.weighted
-    module: E943.Theorems
+    lean: E943Submission.weighted
+    module: Solution
     status: planned
     note: "Bind native result"
   - source: "Positive ordered-pair theorem"
-    lean: Erdos943.ordered_powerful_pairs
-    module: E943.Theorems
+    lean: E943Submission.ordered_powerful_pairs
+    module: Solution
     status: planned
     note: "Bind native result"
   - source: "Erdős 943 exact catalogue theorem"
-    lean: Erdos943.erdos_943
-    module: E943.Catalogue
+    lean: E943Submission.erdos_943
+    module: Solution
     status: planned
     note: "Bind native result and endpoint/little-o correspondence"
 acknowledgements: "OpenAI sharp higher abc authors, Formal Conjectures, Lean, Mathlib and checker developers."
