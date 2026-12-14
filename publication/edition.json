@@ -115,7 +115,9 @@
   "registry": {
     "technical_port": "f8aa136219c7e2383817090715f4ea9981f68482",
     "native_module_and_wrapper_compilation": "PASS",
-    "comparator": "NOT_RUN",
-    "entry": null
+    "comparator": "LOCAL_EXPORT_PASS",
+    "entry": null,
+    "local_independent_kernel": "CON_RON_PASS",
+    "hosted_qualification": "PENDING"
   }
 }

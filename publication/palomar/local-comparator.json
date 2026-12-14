@@ -1,0 +1,54 @@
+{
+  "scope": "LOCAL_PREBUILT_EXPORTS",
+  "registry_qualification": "PENDING",
+  "platform": "arm64-apple-darwin24.6.0",
+  "lean": "4.35.0",
+  "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "substantive_revision": "f8aa136219c7e2383817090715f4ea9981f68482",
+  "inputs": {
+    "Challenge.lean.in": {
+      "bytes": 3875,
+      "sha256": "1ac6b38a4997c97acbbec01caf23a02a26302de244809a13e3aca9e02c70927d"
+    },
+    "Solution.lean.in": {
+      "bytes": 1138,
+      "sha256": "00ba6eca245d4e6d609b1a2d7d92f56d73180c36014b0130e1502126efb7d848"
+    },
+    "comparator.template.json": {
+      "bytes": 289,
+      "sha256": "7764f7b0115d37a6c984fd94e52c15893bc20f18f89e13eb6dc15dc76a3a046a"
+    }
+  },
+  "exports": {
+    "challenge.ndjson": {
+      "bytes": 71517676,
+      "sha256": "b778d17407d6aea27120d3f12f31866d512f98a639f5139aee80b892c20f22da"
+    },
+    "solution.ndjson": {
+      "bytes": 1103263137,
+      "sha256": "f18d538937884058c196f39c713e1b44657c22143cb5b64ecc62c887daa9da09"
+    }
+  },
+  "targets": [
+    "E943Submission.weighted",
+    "E943Submission.ordered_powerful_pairs",
+    "E943Submission.erdos_943"
+  ],
+  "comparator": {
+    "command": "lake comparator --config=comparator.template.json --challenge-from-export=challenge.ndjson --solution-from-export=solution.ndjson --inadvisably-no-sandbox",
+    "exit_code": 0,
+    "output": [
+      "WARNING: Sandbox disabled, this run is not trustworthy.",
+      "Running Lean default kernel on solution",
+      "Lean default kernel accepts the solution",
+      "Your solution is okay!"
+    ]
+  },
+  "con_ron": {
+    "command": "con-ron solution.ndjson",
+    "exit_code": 0,
+    "output": [
+      "con-ron: accepted 108695 declarations (--verified)"
+    ]
+  }
+}

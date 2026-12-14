@@ -10,4 +10,4 @@ The original GitHub preprint is frozen at [v1.0.0-preprint](https://github.com/C
 | Author-side review | [Manuscript review](../paper/REVIEW.md). Specialist human review remains open. |
 | Rights | Component licensing awaits the author's decision. Upstream rights and attributions are in [Sources](../docs/sources.md). |
 | Zenodo | Enable the exact GitHub repository before release. Record the version DOI after the service archives the selected revision and the archive contents are verified. |
-| Palomar and catalogue | The separate module-system port and both wrapper modules compiled in Lean 4.35.0. Comparator qualification remains open. An accepted Palomar entry is required for the solved-status catalogue update. [Status](palomar/README.md) |
+| Palomar and catalogue | The separate module-system port and both wrapper modules compiled in Lean 4.35.0. The local Comparator and con-ron export replays passed. Palomar’s isolated qualification remains open. An accepted Palomar entry is required for the solved-status catalogue update. [Status](palomar/README.md) |
