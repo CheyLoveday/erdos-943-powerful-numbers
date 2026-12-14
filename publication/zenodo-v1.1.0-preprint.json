@@ -1,0 +1,9 @@
+{
+  "zenodo_record": 25213524,
+  "version_doi": "10.5281/zenodo.25213524",
+  "release_commit": "4c184a066e9dd876c2548b832e681a91075105de",
+  "archive_sha256": "67485581f0fd43d11701fd2a84a669bc51becf1ee380896ae962570f9b8c43b5",
+  "archive_provider_md5": "dc6bf7f63253e95adf27a4ee94bbfdfc",
+  "tracked_files_matched": 993,
+  "checksums_manifest_sha256": "50dc7bb1f283f6b9890978e5aae6cae62b03e6188668f32372729245cf67e409"
+}

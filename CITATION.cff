@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Cite the preferred paper title and the versioned source for the edition you use."
 type: software
+doi: 10.5281/zenodo.25213524
 version: "1.1.0-preprint"
 title: "Subpower bounds for weighted sums of two powerful integers via sharp higher abc"
 license: [Apache-2.0, CC-BY-4.0]

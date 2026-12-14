@@ -23,6 +23,8 @@ The Lean 4.35.0 proof compiles. The hosted focused check passed for the three un
 
 [Accessible mathematical explanation](paper/VISUAL_ABSTRACT.md) · [SVG source](assets/visual-abstract.svg)
 
+**Cite the expanded edition.** [Zenodo version DOI 10.5281/zenodo.25213524](https://doi.org/10.5281/zenodo.25213524) · [GitHub prerelease](https://github.com/CheyLoveday/erdos-943-powerful-numbers/releases/tag/v1.1.0-preprint)
+
 ## Start here
 
 | Reader | Route |
