@@ -6,7 +6,7 @@
 
 | Target | Definition / quantifier | Lean declaration |
 | --- | --- | --- |
-| Weighted count | Ordered positive powerful pairs; positive natural weights. For each real \(\varepsilon>0\), one eventual threshold precedes all weights. | [Erdos943.weighted](../E943/Theorems.lean) |
+| Weighted count | Ordered positive powerful pairs; positive natural weights. For each real $\varepsilon>0$, one eventual threshold precedes all weights. | [Erdos943.weighted](../E943/Theorems.lean) |
 | Positive ordered count | Same count with weights 1 and 1; excludes zero; counts diagonal once. | [Erdos943.ordered_powerful_pairs](../E943/Theorems.lean) |
 | Catalogue count | Ordered natural-coordinate convolution, allowing zero as powerful; explicit little-o exponent. | [Erdos943.erdos_943](../E943/Catalogue.lean) |
 

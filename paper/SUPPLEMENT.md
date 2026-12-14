@@ -25,7 +25,7 @@ A separate unit-root check covers all moduli from 2 through 128 and all unit ref
 | Unit-root cases | 5,021 |
 | Two-split telescope cases | 8,873 |
 
-The script rejects the unreduced adverse example \(D=4,a_1=a_2=2\). It also reproduces the worked visual example \((-625,400,81,144)\). These checks were run in Python for the publication preparation, and the exact script and expected JSON are supplied. They do not prove an asymptotic bound, check the external higher-abc theorem, or constitute Lean verification.
+The script rejects the unreduced adverse example $D=4,a_1=a_2=2$. It also reproduces the worked visual example $(-625,400,81,144)$. These checks were run in Python for the publication preparation, and the exact script and expected JSON are supplied. They do not prove an asymptotic bound, check the external higher-abc theorem, or constitute Lean verification.
 
 # Formal correspondence
 

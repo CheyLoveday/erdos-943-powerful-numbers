@@ -1,0 +1,78 @@
+# Preparation only. Recheck current Palomar schema and replace TEMPLATE fields.
+# Do not submit a conditional proof as unconditional; no native result is asserted.
+version: v0.4
+project:
+  name: "Erdős 943: subpower representation bound"
+  description: "Lean 4.35.0 proof candidate for the weighted and catalogue statements, using pinned sharp higher abc."
+  authors:
+  - Chey Loveday
+  license: "TEMPLATE: author's selected source licence"
+  responsible_maintainers:
+  - Chey Loveday
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - "TEMPLATE: select appropriate MSC 2020 classification"
+sources:
+- title: "Subpower bounds for weighted sums of two powerful integers via sharp higher abc"
+  authors:
+  - Chey Loveday
+  type: manuscript
+  relationship: formalizes
+  id: "TEMPLATE: frozen DOI or immutable public URL"
+- title: SharpHigherABC
+  authors:
+  - OpenAI
+  type: formalization
+  relationship: background
+  id: https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean
+- title: Erdős Problem 943
+  type: problem statement
+  relationship: background
+  id: https://github.com/google-deepmind/formal-conjectures/blob/b7b272159faa4b783c84eabf44e115fc099cd33c/FormalConjectures/ErdosProblems/943.lean
+status:
+  scope: "TEMPLATE: bind exact completed formal coverage and higher-abc discharge"
+  sorry_count: "TEMPLATE: verified nonnegative integer"
+  sorry_in_definitions: "TEMPLATE: verified nonnegative integer"
+  axioms:
+  - "TEMPLATE: actual axiom list from final receipt"
+automation:
+  methods:
+  - method: "TEMPLATE: actual human/model workflow"
+    models: []
+    framework: "TEMPLATE: recorded framework"
+    tool_setup: "TEMPLATE: exact execution and disclosure"
+    cost:
+      wall_time: "TEMPLATE: measured or not tracked"
+      spend_usd: "TEMPLATE: actual spend or not tracked"
+      hardware: "TEMPLATE: actual environment"
+    prompting_notes: "TEMPLATE: final author-approved disclosure"
+  spend_usd: "TEMPLATE: actual or not tracked"
+  notes: "TEMPLATE: record human roles and assistance"
+fidelity:
+  divergences: "The catalogue target includes natural-number zero endpoints; the weighted count uses positive coordinates. The explicit bridge is in E943.Catalogue."
+review:
+  status: "Preparation; final proof verification pending"
+  reviewers:
+  - "TEMPLATE: actual reviewers, or none"
+  notes: "Source baseline 364bec4976ec6477cff6da15b2201efe3b6983e1; preserve actual checker evidence."
+alignment:
+  namespace: Erdos943
+  statements:
+  - source: "Weighted theorem"
+    lean: Erdos943.weighted
+    module: E943.Theorems
+    status: planned
+    note: "Bind native result"
+  - source: "Positive ordered-pair theorem"
+    lean: Erdos943.ordered_powerful_pairs
+    module: E943.Theorems
+    status: planned
+    note: "Bind native result"
+  - source: "Erdős 943 exact catalogue theorem"
+    lean: Erdos943.erdos_943
+    module: E943.Catalogue
+    status: planned
+    note: "Bind native result and endpoint/little-o correspondence"
+acknowledgements: "OpenAI sharp higher abc authors, Formal Conjectures, Lean, Mathlib and checker developers."

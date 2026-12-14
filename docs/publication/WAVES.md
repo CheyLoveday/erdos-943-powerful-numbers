@@ -13,7 +13,6 @@ flowchart TD
     V2 --> V3["V3 · strict protected comparison and six checks"]
     V0 --> P1["P1 · publication reader and aligned manuscript"]
     P1 --> P2["P2 · typeset, review, finite replay, crosswalk"]
-    V2 --> P2
     P1 --> P3["P3 · metadata, rights, public-safe evidence"]
     V3 --> R1["R1 · seal verified edition"]
     P2 --> R1
@@ -34,7 +33,7 @@ Publication writing and metadata preparation can proceed alongside V1–V3. Inte
 | W1 / V1 focused dependency | V0; authorised actual environment | dependency receipt for sharp_higher_abc and fromOpenAI | Exact type and permitted transitive axioms, successful targeted native build. At first substantial port blocker stop and report file, declaration, error and estimated scope; no full port. |
 | W1 / P1 publication preparation | V0 | visual README, SVG, canonical assembled manuscript, supplement, crosswalk, draft citation, finite controls, this register | Reader paths and mathematical guards preserved. Draft prepared on separate branch; no formal status promotion. |
 | W2 / V2 deduction | V1 PASS | complete E943 build; three final theorem types and boundary examples | Actual source-bound native type matches and axiom outputs; reject conditional replacement, sorryAx and unapproved custom axioms. Stop on first material failure. |
-| W2 / P2 edition review | P1; update verification claims from V2, final V3 receipt before freeze | main/supplement PDFs, source-bound review records, finite output, link and diagram checks | Reassemble from canonical source; inspect both PDFs; check exact mathematical correspondence; actual odManuscript receipt; distinguish model-assisted and specialist review. No stale or unrelated PDF. |
+| W2 / P2 edition review | P1; begin immediately; incorporate V2/V3 results before freeze | main/supplement PDFs, source-bound review records, finite output, link and diagram checks | Reassemble from canonical source; inspect both PDFs; check exact mathematical correspondence; actual odManuscript receipt or explicit author-approved limitation if unavailable; distinguish model-assisted and specialist review. No stale or unrelated PDF. |
 | W2 / P3 metadata and public scope | P1; author rights/metadata choices | actual licence scope, notices, citation, edition/provenance template, sanitised evidence | No private workspace information or access credentials; no false DOI or proof status. Do not grant rights on the author's behalf. |
 | W3 / V3 strict verification | V2 PASS; reviewed strict preview and remaining budget | six per-checker outputs, protected comparison, exported axiom audit, cleanup/settlement | Complete comparison for three theorem types and ten definitions; six completed passes on the same export; only standard permitted axioms. Report timeouts/failures separately, never promote incomplete evidence. |
 | W4 / R1 seal edition | V3 PASS + P2 + P3 | immutable selected source and reader payload, manifest, hashes | All claims mapped to real evidence. If documentation is integrated after a verified run, bind unchanged selected source bytes and original receipts honestly; re-run affected selections where required. Human release decision pending. |

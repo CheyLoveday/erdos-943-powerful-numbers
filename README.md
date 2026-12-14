@@ -2,20 +2,20 @@
 
 **Chey Loveday · research preprint preparation**
 
-For positive powerful integers \(P,Q\), put
+For positive powerful integers $P,Q$, put
 
-\[
+$$
 R_{u,v}(n)=\#\{(P,Q):uP+vQ=n\},\qquad u,v\in\mathbb N_{>0}.
-\]
+$$
 
 The written argument establishes, using OpenAI's sharp higher abc theorem,
 
-\[
+$$
 \forall\varepsilon>0\quad \exists N_\varepsilon\quad
 \forall n\ge N_\varepsilon\quad\forall u,v\ge1:\quad R_{u,v}(n)\le n^\varepsilon.
-\]
+$$
 
-The case \(u=v=1\), with at most two zero-endpoint contributions, yields the exact eventual little-o formulation of [Erdős Problem 943](https://www.erdosproblems.com/943).
+The case $u=v=1$, with at most two zero-endpoint contributions, yields the exact eventual little-o formulation of [Erdős Problem 943](https://www.erdosproblems.com/943).
 
 **Status:** Ordinary deduction written; manuscript and formalisation are candidates under review. Lean 4.35.0 source prepared. Three odProof RC1 offline previews and five adverse input tests are reported passed at the [frozen proof baseline](https://github.com/CheyLoveday/erdos-943-powerful-numbers/commit/364bec4976ec6477cff6da15b2201efe3b6983e1). Native compilation, transitive axiom audit, protected comparison and checker replay remain pending at that baseline. This publication branch does not change it.
 
@@ -54,7 +54,7 @@ flowchart TD
     W --> E["Unweighted catalogue bridge; include endpoints"]
 ~~~
 
-The telescope does not need growing order: for each fixed exponent loss, choose the order and exceptional-polynomial degree bound before taking the limit in \(n\). The weighted statement is a convenient uniform formulation, not logically stronger in asymptotic scale than the unweighted result (the latter implies it by multiplying the equation by \((uv)^2\)).
+The telescope does not need growing order: for each fixed exponent loss, choose the order and exceptional-polynomial degree bound before taking the limit in $n$. The weighted statement is a convenient uniform formulation, not logically stronger in asymptotic scale than the unweighted result (the latter implies it by multiplying the equation by $(uv)^2$).
 
 ## Assurance boundary
 
