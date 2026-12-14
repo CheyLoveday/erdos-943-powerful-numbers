@@ -11,7 +11,7 @@ The two Markdown inputs were read from the private publication branch at ddaddf4
 | render.py | 3,441 | 24ce1509ace240e3761bc04fb04b29d0ef85dc2b5df14d3ab904c76ea13db26a |
 | linebreaks.lua | 860 | 187daae601e5faff6b9661ce1a931e8d23d2a71fcfd7fd3f2d612a6a623dedc3 |
 | E943.pdf | 63,780 | 6d354e03196bf7690718d76973412ea46235e865fc5ffd2d27893d1d353ce0d3 |
-| E943-supplement.pdf | 38,902 | 2d5ac384593ac6974c54ed7c48df26c55d52e8d490f93a6e074d63a742dd72c4 |
+| E943-supplement.pdf | 38,903 | 2d5ac384593ac6974c54ed7c48df26c55d52e8d490f93a6e074d63a742dd72c4 |
 
 The two source Git blob identifiers are 6f7124dda903c609295acff69645f4eca3733d71 and 6b1d2dc253e13aa2b87dbb9dcc166cf15678ab44 respectively. Renderer and filter blob identifiers are 48e5dd9adfab00eb588baf7a830d272d0d260fa2 and a58bb15aa6a3b0ccce69aa977a9699c16d59fc6c.
 
