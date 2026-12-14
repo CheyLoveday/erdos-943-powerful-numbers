@@ -11,7 +11,7 @@ The reader edition uses the mathematical source at the first preprint release. T
 
 ## Minor comments
 
-1. Context cites Chojecki’s square-sieve result, the registered seven-eighteenths bound, the Vojta-based preprint and the separately reported formal result. The provided description of Roy’s application lacked an identifiable primary citation. A direct bibliographic match remains open. [Article references](MANUSCRIPT.md#references)
+1. Context cites Chojecki’s square-sieve result, the registered seven-eighteenths bound, the Vojta-based preprint, the separately reported formal result and Roy van Rijn’s use of the joint radical theorem for sums and differences. The new text cites van Rijn’s Theorem 1.1 directly. [Article references](MANUSCRIPT.md#references)
 2. The candidate byline uses Chey Loveday and the affiliation listed in the author’s A343099 archive. [Public citation metadata](https://github.com/CheyLoveday/a343099/blob/v1.0.1/CITATION.cff)
 
 ## Technical notes

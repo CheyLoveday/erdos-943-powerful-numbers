@@ -18,7 +18,7 @@ The mathematical input is the sharp higher abc theorem in the pinned OpenAI deve
 
 The weighted formulation makes the common threshold explicit. Given the unweighted bound, multiplying $uP+vQ=n$ by $(uv)^2$ gives two powerful summands at a target at most $n^5$ whenever the positive representation family is nonempty. This follows from $u,v\le n$ and from multiplying each original summand by a square and a cube.
 
-Contemporaneous work includes a Vojta-based approach to the unweighted problem and a separate reported Lean submission (references [4] and [5]). The present paper records its own proof and provenance; no claim of priority or uniqueness is made.
+Contemporaneous work includes a Vojta-based approach to the unweighted problem and a separate reported Lean submission (references [4] and [5]). Van Rijn [9] treats both sums and differences with the joint radical theorem on products of marked lines. This paper uses sharp higher abc through the primitive telescope below. The present paper records its own proof and provenance; no claim of priority or uniqueness is made.
 
 For context, Chojecki [7] obtains the bound $O_\varepsilon(n^{2/5+\varepsilon})$ by a square-sieve argument. The registered seven-eighteenths bound [8] also concerns the unweighted count. The present deduction uses the rational form of sharp higher abc and gives a threshold uniform in the two positive weights.
 

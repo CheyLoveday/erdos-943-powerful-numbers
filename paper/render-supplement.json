@@ -2,7 +2,7 @@
   "schema_version": 1,
   "kind": "render",
   "role": "supplement",
-  "pdf_sha256": "eae8d5fa76cf09887ea7466370eb19e5167d3fd4c756f5d772f3bcf9e843808d",
+  "pdf_sha256": "5ea2b66fffdf7119a663264298ef525bcc3ff9e5b886df2d47806db052f61aaf",
   "source_sha256": "b5538fd72adbdb468bc0f832c218b8940cd0e4970aa4d3c8245f73886d6270cb",
   "profile_sha256": "a0831dadca1ba48e0721897d37396defac29096158b358ef03073b97226c9e54",
   "renderer": "Pandoc 3.9.0 / Tectonic 0.16.9",

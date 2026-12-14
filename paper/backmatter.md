@@ -16,3 +16,4 @@ We credit the OpenAI theorem development, Lean and Mathlib contributors and chec
 6. Google DeepMind / Formal Conjectures contributors, [Erdős 943 catalogue statement](https://github.com/google-deepmind/formal-conjectures/blob/b7b272159faa4b783c84eabf44e115fc099cd33c/FormalConjectures/ErdosProblems/943.lean), pinned revision b7b272159faa4b783c84eabf44e115fc099cd33c.
 7. Przemek Chojecki, [Erdős Problem 943 on sums of two squarefull numbers](https://www.ulam.ai/research/erdos943.pdf), 18 March 2026, Theorem 1.2.
 8. [Sums of two powerful numbers: a seven-eighteenths bound](https://delphi.science/r/palomar/PALOMAR-2026-12-11-000064), Palomar entry PALOMAR-2026-12-11-000064.
+9. Roy van Rijn, [Erdős Problem 943 and the Asymptotics of Square-Full Triples](https://hexagonmath.org/pdf/2612.02061v1), 14 December 2026, Theorem 1.1.

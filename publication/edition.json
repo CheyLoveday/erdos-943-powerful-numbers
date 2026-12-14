@@ -11,8 +11,8 @@
     },
     {
       "path": "paper/MANUSCRIPT.md",
-      "bytes": 14896,
-      "sha256": "6a7b7c70140fd86c351b24b4ef79a6fc5f509c884dfc8a992bff20a4f7af29ac"
+      "bytes": 15229,
+      "sha256": "963ac9c9ada4aa187e8c7d7cc99fafcceebcc1c3ed911c843b27c9d207b5ae4b"
     },
     {
       "path": "paper/SUPPLEMENT.md",
@@ -21,13 +21,13 @@
     },
     {
       "path": "paper/E943.pdf",
-      "bytes": 48112,
-      "sha256": "9bd5b8f8ac1d7c1db6807637431ea9c337f03b4dba2833e261e706e5e0c61904"
+      "bytes": 48484,
+      "sha256": "7506f047ba54a6c471ba44f77e7615ab3a7cd014659b5a225054a7246a96cd16"
     },
     {
       "path": "paper/E943-supplement.pdf",
       "bytes": 22188,
-      "sha256": "eae8d5fa76cf09887ea7466370eb19e5167d3fd4c756f5d772f3bcf9e843808d"
+      "sha256": "5ea2b66fffdf7119a663264298ef525bcc3ff9e5b886df2d47806db052f61aaf"
     },
     {
       "path": "paper/LAMPORT_PLUS.md",
@@ -111,5 +111,11 @@
     "frozen_export_all_axioms": "PASS",
     "independent_source_comparison": "INCOMPLETE"
   },
-  "archival_doi": null
+  "archival_doi": null,
+  "registry": {
+    "technical_port": "f8aa136",
+    "native_module_and_wrapper_compilation": "PASS",
+    "comparator": "NOT_RUN",
+    "entry": null
+  }
 }

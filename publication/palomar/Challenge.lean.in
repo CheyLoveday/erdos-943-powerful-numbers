@@ -7,7 +7,7 @@ public import Mathlib
 /-!
 # Independent E943 statement surface
 
-Prepared from the frozen reference transcription at 364bec4976ec6477cff6da15b2201efe3b6983e1. This file is a challenge-only template. The deliberate theorem placeholders are never imported by the solution.
+Prepared from the frozen reference transcription at aa956013c7c8d0284a98a9ed975f580e31aa9bd5. This file is a challenge-only template. The deliberate theorem placeholders are never imported by the solution.
 -/
 
 /-
@@ -38,7 +38,7 @@ def pairs (n u v : ℕ) : Finset (ℕ × ℕ) :=
 /-- Count the positive powerful points on the ordered antidiagonal. -/
 def orderedPairs (n : ℕ) : Finset (ℕ × ℕ) :=
   Finset.filter (fun p => 0 < p.1 ∧ 0 < p.2 ∧ Nat.Powerful p.1 ∧ Nat.Powerful p.2)
-    (Finset.antidiagonal n)
+    (Finset.HasAntidiagonal.antidiagonal n)
 
 end E943
 
@@ -78,7 +78,7 @@ end Set
 namespace AdditiveCombinatorics
 
 def sumConv {R : Type*} [Semiring R] (f g : ℕ → R) (n : ℕ) : R :=
-  (Finset.antidiagonal n).sum (fun p => f p.1 * g p.2)
+  (Finset.HasAntidiagonal.antidiagonal n).sum (fun p => f p.1 * g p.2)
 
 noncomputable def sumRep (A : Set ℕ) : ℕ → ℕ :=
   sumConv (Set.indicatorOne A) (Set.indicatorOne A)
@@ -90,7 +90,7 @@ namespace E943
 open AdditiveCombinatorics Finset
 
 def cataloguePairs (n : ℕ) : Finset (ℕ × ℕ) :=
-  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2) (antidiagonal n)
+  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2) (Finset.HasAntidiagonal.antidiagonal n)
 
 end E943
 

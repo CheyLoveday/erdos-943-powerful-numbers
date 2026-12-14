@@ -87,18 +87,18 @@
     "main": {
       "source": {
         "path": "MANUSCRIPT.md",
-        "byte_size": 14896,
-        "sha256": "6a7b7c70140fd86c351b24b4ef79a6fc5f509c884dfc8a992bff20a4f7af29ac"
+        "byte_size": 15229,
+        "sha256": "963ac9c9ada4aa187e8c7d7cc99fafcceebcc1c3ed911c843b27c9d207b5ae4b"
       },
       "contents_pages": [],
       "render_receipt": {
         "path": "render-main.json",
         "byte_size": 423,
-        "sha256": "aab23cd0e30f6d54efe54eec268084c63f8d7488b28ac3d5cdf970cfe8468be6"
+        "sha256": "4e7f0bd29a4c91ab39844b40b22a6bee47278dbe834f18ca8ca23bc22ae8a669"
       },
       "path": "E943.pdf",
-      "byte_size": 48112,
-      "sha256": "9bd5b8f8ac1d7c1db6807637431ea9c337f03b4dba2833e261e706e5e0c61904"
+      "byte_size": 48484,
+      "sha256": "7506f047ba54a6c471ba44f77e7615ab3a7cd014659b5a225054a7246a96cd16"
     },
     "supplement": {
       "source": {
@@ -110,11 +110,11 @@
       "render_receipt": {
         "path": "render-supplement.json",
         "byte_size": 429,
-        "sha256": "4638c79717f6c8344480d5724019ee31913992c1d119e8a37f68358fe298f5a6"
+        "sha256": "4188cb0beacebd7ac2620811b305b5d1e41aaef3393505f2d20f49ebb11b9fd5"
       },
       "path": "E943-supplement.pdf",
       "byte_size": 22188,
-      "sha256": "eae8d5fa76cf09887ea7466370eb19e5167d3fd4c756f5d772f3bcf9e843808d"
+      "sha256": "5ea2b66fffdf7119a663264298ef525bcc3ff9e5b886df2d47806db052f61aaf"
     }
   }
 }
