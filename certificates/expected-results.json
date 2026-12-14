@@ -1,0 +1,20 @@
+{
+  "fixed_coefficient_fibres": 6519,
+  "limit": 500,
+  "powerful_count": 37,
+  "scope": "finite arithmetic controls only; no higher-abc or Lean verification",
+  "two_split_cases": 8873,
+  "unit_root_cases": 5021,
+  "unreduced_rejected": true,
+  "visual_example": [
+    -625,
+    400,
+    81,
+    144
+  ],
+  "weighted_pairs": 6837,
+  "weights": [
+    1,
+    4
+  ]
+}
