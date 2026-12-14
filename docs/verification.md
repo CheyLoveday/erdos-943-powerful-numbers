@@ -68,4 +68,4 @@ The strict run uses bundled Leanchecker, Leanchecker-paranoid, Lean4Lean, Nanoda
 | 8 | 1 | 3 |
 | 9 | 2 | 4 |
 
-The focused deduction checks these six inputs and the direct convolution count at 0 and 9. The general relationship is `E943.sumRep_eq_card`. [Boundary scratch](../check/Boundaries.lean) · [Catalogue bridge](../E943/Catalogue.lean)
+The focused deduction checks these six inputs and the direct convolution count at 0 and 9 by kernel reduction. The general relationship is `E943.sumRep_eq_card`. [Boundary scratch](../check/Boundaries.lean) · [Catalogue bridge](../E943/Catalogue.lean)
