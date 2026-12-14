@@ -1,0 +1,26 @@
+{
+  "verified_source_commit": "aa956013c7c8d0284a98a9ed975f580e31aa9bd5",
+  "first_release_commit": "7042f079b6afd5f857b5edd7ee617745a7888111",
+  "first_release_tag": "v1.0.0-preprint",
+  "only_changes_from_verified_source_to_first_release": [
+    "README.md",
+    "docs/proof.md",
+    "docs/verification.md"
+  ],
+  "verified_proof_roots": [
+    "E943.lean",
+    "E943",
+    "lean-toolchain",
+    "lakefile.toml",
+    "lake-manifest.json",
+    "vendor/openai",
+    "check",
+    "verification/reference"
+  ],
+  "original_vendor_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "original_snapshot_commit_in_this_repository": "364bec4976ec6477cff6da15b2201efe3b6983e1",
+  "patched_vendor_files": 13,
+  "focused_receipt_sha256": "cd346da1099b44361ca2a4a0cabc8eb93004c3abbc1df831f6d50d9dd97e4f61",
+  "export_replay_receipt_sha256": "2c0938913883999fa38a83d9e876c10ffddf855655f6dc2b8e1e2b5b495366bf",
+  "strict_source_incomplete_receipt_sha256": "5e640f64909461081492dc33a0c684a95d325249d0c51beaf07303f514260fdc"
+}

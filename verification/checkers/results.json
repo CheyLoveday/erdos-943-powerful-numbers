@@ -1,0 +1,87 @@
+{
+  "run_id": "1bc6d4126aedc24199e0f38963a30d4f",
+  "CLI": "odProof 0.1.0rc1",
+  "Lean": "4.35.0",
+  "results": [
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 203574,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+      },
+      "stdout": "checkers/leanchecker.stdout.txt"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "leanchecker-paranoid",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 233465,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "b4a5a2119e1d34b46527d63317f417c74261b65eeb93f14026389da2519c2ead"
+      },
+      "stdout": "checkers/leanchecker-paranoid.stdout.txt"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "lean4lean",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 238835,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "dc3cce3a1ac64cada38f9a3713caff7cd5b6ff4905c902a67f535413c5d0ae7a"
+      },
+      "stdout": "checkers/lean4lean.stdout.txt"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "nanoda",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 42257,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": "checkers/nanoda.stdout.txt"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-leche",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 35097,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "c00e0c77aaaad86d24de00466e12fc6e0411dacd3e0573f7c50b1631c86f5d1e"
+      },
+      "stdout": "checkers/con-leche.stdout.txt"
+    },
+    {
+      "cleanup_confirmed": true,
+      "complete": true,
+      "name": "con-ron",
+      "returncode": 0,
+      "stage": "PASS",
+      "elapsed_ms": 20175,
+      "streams_sha256": {
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "aaa3cff7df75fc50e311f9e8bac6f441dee3a96c69b9ae204c17efd5672d8f13"
+      },
+      "stdout": "checkers/con-ron.stdout.txt"
+    }
+  ],
+  "strict_axiom_audit_exit_code": 0,
+  "note": "Checker executable versions are not fields in this hosted receipt. The replay used the pinned RC1 checker environment."
+}

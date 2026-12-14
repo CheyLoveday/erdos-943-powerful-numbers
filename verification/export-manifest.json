@@ -1,0 +1,19 @@
+{
+  "encoded_artifact": {
+    "filename": "E943-theorem-export.ndjson.zst",
+    "bytes": 158864446,
+    "sha256": "0988b8b0b46a50d3180554e08ded8c6709c802b850470a33c0cdf5deb9f193ea"
+  },
+  "lean_export": {
+    "bytes": 1102725328,
+    "sha256": "7e0f35583f379d2bd0356c9d53ecc8e434d88e43f10746c1d538368cfb0e2e23",
+    "targets": [
+      "Erdos943.erdos_943",
+      "Erdos943.ordered_powerful_pairs",
+      "Erdos943.weighted"
+    ]
+  },
+  "source_commit": "aa956013c7c8d0284a98a9ed975f580e31aa9bd5",
+  "replay_receipt_sha256": "2c0938913883999fa38a83d9e876c10ffddf855655f6dc2b8e1e2b5b495366bf",
+  "distribution": "Attach the compressed export to the expanded GitHub release. Availability is confirmed on the release asset page."
+}

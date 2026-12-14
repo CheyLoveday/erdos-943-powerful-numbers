@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "edition_id": "e943-v1.1.0-preprint-candidate",
+  "metadata": {
+    "schema_version": 1,
+    "main_title": "Subpower bounds for weighted sums of two powerful integers via sharp higher abc",
+    "supplement_title": "Supplementary material",
+    "authors": [
+      {
+        "name": "Chey Loveday",
+        "id": "chey-loveday",
+        "affiliation_ids": [
+          "overdog"
+        ]
+      }
+    ],
+    "affiliations": [
+      {
+        "id": "overdog",
+        "name": "Overdog.ai Ltd, Colchester, England"
+      }
+    ],
+    "main_region": {
+      "page": 1,
+      "bbox": [
+        30,
+        35,
+        565,
+        220
+      ]
+    },
+    "supplement_region": {
+      "page": 1,
+      "bbox": [
+        30,
+        35,
+        565,
+        220
+      ]
+    }
+  },
+  "profile": {
+    "schema_version": 1,
+    "id": "e943-preprint-reader-v1",
+    "stage": "draft",
+    "article_type": "mathematical preprint and supplement",
+    "main": {
+      "abstract": "required",
+      "contents": "optional",
+      "required_sections": [
+        "Introduction",
+        "Proof",
+        "Verification, scope and acknowledgements",
+        "References"
+      ]
+    },
+    "supplement": {
+      "abstract": "required",
+      "contents": "optional",
+      "required_sections": [
+        "Scope and source identity",
+        "Exact finite arithmetic controls",
+        "Formal correspondence",
+        "Verification and limitations",
+        "Reproduction"
+      ],
+      "designation": "Supplementary material",
+      "title_relation": "explicit"
+    },
+    "provenance": {
+      "source": "E943 author-side edition",
+      "checked_on": "2026-12-14",
+      "interpretation": "Check the selected title blocks and named sections. The inspection is technical."
+    },
+    "rules": [
+      {
+        "id": "visual-review",
+        "stages": [
+          "draft"
+        ],
+        "level": "required",
+        "interpretation": "Inspect the full visual rendering of all pages."
+      }
+    ]
+  },
+  "documents": {
+    "main": {
+      "source": {
+        "path": "MANUSCRIPT.md",
+        "byte_size": 14896,
+        "sha256": "6a7b7c70140fd86c351b24b4ef79a6fc5f509c884dfc8a992bff20a4f7af29ac"
+      },
+      "contents_pages": [],
+      "render_receipt": {
+        "path": "render-main.json",
+        "byte_size": 423,
+        "sha256": "aab23cd0e30f6d54efe54eec268084c63f8d7488b28ac3d5cdf970cfe8468be6"
+      },
+      "path": "E943.pdf",
+      "byte_size": 48112,
+      "sha256": "9bd5b8f8ac1d7c1db6807637431ea9c337f03b4dba2833e261e706e5e0c61904"
+    },
+    "supplement": {
+      "source": {
+        "path": "SUPPLEMENT.md",
+        "byte_size": 4212,
+        "sha256": "b5538fd72adbdb468bc0f832c218b8940cd0e4970aa4d3c8245f73886d6270cb"
+      },
+      "contents_pages": [],
+      "render_receipt": {
+        "path": "render-supplement.json",
+        "byte_size": 429,
+        "sha256": "4638c79717f6c8344480d5724019ee31913992c1d119e8a37f68358fe298f5a6"
+      },
+      "path": "E943-supplement.pdf",
+      "byte_size": 22188,
+      "sha256": "eae8d5fa76cf09887ea7466370eb19e5167d3fd4c756f5d772f3bcf9e843808d"
+    }
+  }
+}

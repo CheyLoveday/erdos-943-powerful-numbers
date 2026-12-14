@@ -1,0 +1,3 @@
+{"axioms":["propext","Classical.choice","Quot.sound"],"root":"Erdos943.erdos_943"}
+{"axioms":["propext","Classical.choice","Quot.sound"],"root":"Erdos943.ordered_powerful_pairs"}
+{"axioms":["propext","Classical.choice","Quot.sound"],"root":"Erdos943.weighted"}

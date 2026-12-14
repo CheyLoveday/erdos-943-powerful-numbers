@@ -1,0 +1,115 @@
+{
+  "version": "v1.1.0-preprint",
+  "state": "candidate",
+  "first_release_commit": "7042f079b6afd5f857b5edd7ee617745a7888111",
+  "verified_proof_commit": "aa956013c7c8d0284a98a9ed975f580e31aa9bd5",
+  "artifact_inventory": [
+    {
+      "path": "docs/proof.md",
+      "bytes": 10271,
+      "sha256": "8345cd0187edf952eab755c27a1d786adccb3ea3a2fd998ba17a8eb4d12086e9"
+    },
+    {
+      "path": "paper/MANUSCRIPT.md",
+      "bytes": 14896,
+      "sha256": "6a7b7c70140fd86c351b24b4ef79a6fc5f509c884dfc8a992bff20a4f7af29ac"
+    },
+    {
+      "path": "paper/SUPPLEMENT.md",
+      "bytes": 4212,
+      "sha256": "b5538fd72adbdb468bc0f832c218b8940cd0e4970aa4d3c8245f73886d6270cb"
+    },
+    {
+      "path": "paper/E943.pdf",
+      "bytes": 48112,
+      "sha256": "9bd5b8f8ac1d7c1db6807637431ea9c337f03b4dba2833e261e706e5e0c61904"
+    },
+    {
+      "path": "paper/E943-supplement.pdf",
+      "bytes": 22188,
+      "sha256": "eae8d5fa76cf09887ea7466370eb19e5167d3fd4c756f5d772f3bcf9e843808d"
+    },
+    {
+      "path": "paper/LAMPORT_PLUS.md",
+      "bytes": 17850,
+      "sha256": "65e72e1dced5fbc0dc116aeba00e88ad40741f44b5b53366265472372bebf8d7"
+    },
+    {
+      "path": "paper/EXPLAINED.md",
+      "bytes": 8571,
+      "sha256": "e8d68a6850e9a4fa2cf31d08663ac9f9fd7a98e3ba0d9484cba76a89d496bc2f"
+    },
+    {
+      "path": "paper/READER_CHECK.md",
+      "bytes": 4954,
+      "sha256": "5378f6731b4a1f567b99bffef11d52227b3615bc8327ec0f7867142eeabc77fc"
+    },
+    {
+      "path": "assets/visual-abstract.svg",
+      "bytes": 5532,
+      "sha256": "39672562ebf73640424c090d1899ee07371d001a7b0107be87b9f9637ea2904d"
+    },
+    {
+      "path": "verification/receipt.json",
+      "bytes": 1268,
+      "sha256": "2c0938913883999fa38a83d9e876c10ffddf855655f6dc2b8e1e2b5b495366bf"
+    },
+    {
+      "path": "verification/receipts/focused-deduction.json",
+      "bytes": 1220,
+      "sha256": "cd346da1099b44361ca2a4a0cabc8eb93004c3abbc1df831f6d50d9dd97e4f61"
+    },
+    {
+      "path": "verification/receipts/strict-source-incomplete.json",
+      "bytes": 703,
+      "sha256": "5e640f64909461081492dc33a0c684a95d325249d0c51beaf07303f514260fdc"
+    },
+    {
+      "path": "verification/export-manifest.json",
+      "bytes": 729,
+      "sha256": "1f9eef139e1a48862075cae37a1d2ba9eb67adeb0bbfec5c7c2bfdbd60f5f4e4"
+    },
+    {
+      "path": "verification/source-binding.json",
+      "bytes": 1015,
+      "sha256": "138f6558f4a8405c4cffb06c29a6dae6d918018dca9065d55b77c2f6911fff0a"
+    },
+    {
+      "path": "verification/axioms.ndjson",
+      "bytes": 261,
+      "sha256": "f3727657f9cf9155b48e052e899f5cccc59ae2b95071b7e87b4eedfcf4ef7e0d"
+    },
+    {
+      "path": "verification/statements.json",
+      "bytes": 541,
+      "sha256": "09835c13c8e4d9e33fc872ae4eedded22955c47c946bbe9fda0e20d4ebe7fc53"
+    },
+    {
+      "path": "vendor/openai/lean435-port.json",
+      "bytes": 3878,
+      "sha256": "09656629683e7e10c8a9753df29fb46f07cb13950a9ac415b8304ffb9653a08d"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 725,
+      "sha256": "9e8cdcba78761773ad3e0ef7aa31f1b7b64fd8776bcae604f8922a229f618bad"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 641,
+      "sha256": "79c6847fbcc0aa52e76cfabe7d361d86e4a3e16af6902108e183114fe2cf0ec9"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 241,
+      "sha256": "7e012a329397ab4802ffc730086f1ce6341002b9df29914de9f793a89f98cb88"
+    }
+  ],
+  "verification": {
+    "focused_final_interfaces_and_axioms": "PASS",
+    "frozen_export_six_checkers": "PASS",
+    "frozen_export_all_axioms": "PASS",
+    "independent_source_comparison": "INCOMPLETE"
+  },
+  "archival_doi": null
+}

@@ -1,0 +1,7 @@
+{
+  "edition": "v1.1.0-preprint",
+  "release_state": "candidate",
+  "git_source_binding": "verification/source-binding.json",
+  "export_manifest": "verification/export-manifest.json",
+  "first_release_published_at": "2026-12-14T20:05:54Z"
+}

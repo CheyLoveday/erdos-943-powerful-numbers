@@ -1,0 +1,119 @@
+module
+
+public import Mathlib
+
+@[expose] public section
+
+/-!
+# Independent E943 statement surface
+
+Prepared from the frozen reference transcription at 364bec4976ec6477cff6da15b2201efe3b6983e1. This file is a challenge-only template. The deliberate theorem placeholders are never imported by the solution.
+-/
+
+/-
+Copyright 2025 The Formal Conjectures Authors.
+Released under the Apache License, Version 2.0.
+The `Full`, `Powerful` and decidability declarations use the specification
+from FormalConjecturesForMathlib/Data/Nat/Full.lean.
+-/
+namespace Nat
+
+def Full (k n : ℕ) : Prop := ∀ p ∈ n.primeFactors, p ^ k ∣ n
+
+instance Full.decide (k n : ℕ) : Decidable (Full k n) := by
+  unfold Full
+  infer_instance
+
+abbrev Powerful : ℕ → Prop := (2).Full
+
+end Nat
+
+namespace E943
+
+/-- Count ordered points in the positive integer square with the given weighted sum. -/
+def pairs (n u v : ℕ) : Finset (ℕ × ℕ) :=
+  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2 ∧ u * p.1 + v * p.2 = n)
+    (Finset.Icc 1 n ×ˢ Finset.Icc 1 n)
+
+/-- Count the positive powerful points on the ordered antidiagonal. -/
+def orderedPairs (n : ℕ) : Finset (ℕ × ℕ) :=
+  Finset.filter (fun p => 0 < p.1 ∧ 0 < p.2 ∧ Nat.Powerful p.1 ∧ Nat.Powerful p.2)
+    (Finset.antidiagonal n)
+
+end E943
+
+namespace E943
+
+open NumberField IsDedekindDomain
+
+open Classical in
+/-- Sum the log norms of the finite places that distinguish two coordinates. -/
+noncomputable def rationalRadical {ι : Type} (a : ι → ℚ) : ℝ :=
+  ∑ᶠ v : HeightOneSpectrum (𝓞 ℚ),
+    if ∀ i j, v.valuation ℚ (a i) = v.valuation ℚ (a j)
+    then 0 else Real.log (Ideal.absNorm v.asIdeal)
+
+/-- The rational height input, uniform outside one homogeneous equation. -/
+def RationalSharp : Prop :=
+  ∀ (k : ℕ), 2 ≤ k → ∀ η : ℝ, 0 < η →
+    ∃ (F : MvPolynomial (Fin k) ℚ) (C : ℝ), F ≠ 0 ∧ F.IsHomogeneous F.totalDegree ∧
+      ∀ a : Fin (k+1) → ℚ, (∑ i, a i) = 0 → (∀ i, a i ≠ 0) →
+        MvPolynomial.aeval (a ∘ Fin.castSucc) F ≠ 0 →
+          Height.logHeight a ≤ (1 + η) * rationalRadical a + C
+
+end E943
+
+/-
+Copyright 2025 The Formal Conjectures Authors.
+Released under the Apache License, Version 2.0.
+The catalogue definitions and target use the Formal Conjectures specification.
+-/
+namespace Set
+
+noncomputable def indicatorOne {α R : Type*} [One R] [Zero R] (A : Set α) : α → R :=
+  Set.indicator A (fun _ => 1)
+
+end Set
+
+namespace AdditiveCombinatorics
+
+def sumConv {R : Type*} [Semiring R] (f g : ℕ → R) (n : ℕ) : R :=
+  (Finset.antidiagonal n).sum (fun p => f p.1 * g p.2)
+
+noncomputable def sumRep (A : Set ℕ) : ℕ → ℕ :=
+  sumConv (Set.indicatorOne A) (Set.indicatorOne A)
+
+end AdditiveCombinatorics
+
+namespace E943
+
+open AdditiveCombinatorics Finset
+
+def cataloguePairs (n : ℕ) : Finset (ℕ × ℕ) :=
+  Finset.filter (fun p => Nat.Powerful p.1 ∧ Nat.Powerful p.2) (antidiagonal n)
+
+end E943
+
+namespace E943Submission
+
+open AdditiveCombinatorics Nat Filter
+open scoped Asymptotics
+
+/-- Uniform eventual bound for ordered positive powerful representations with positive natural weights. -/
+theorem weighted :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ∀ u v : ℕ, 0 < u → 0 < v →
+      ((E943.pairs n u v).card : ℝ) ≤ (n : ℝ)^ε := by
+  sorry
+
+/-- The ordered positive unweighted representation bound. -/
+theorem ordered_powerful_pairs :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop,
+      ((E943.orderedPairs n).card : ℝ) ≤ (n : ℝ)^ε := by
+  sorry
+
+/-- The literal catalogue conclusion, including natural-number endpoints. -/
+theorem erdos_943 :
+    ∃ (o : ℕ → ℝ), o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ᶠ n in atTop, (sumRep Powerful n) ≤ (n : ℝ)^(o n) := by
+  sorry
+
+end E943Submission

@@ -1,0 +1,30 @@
+{
+  "source": "axioms.ndjson",
+  "sha256": "f3727657f9cf9155b48e052e899f5cccc59ae2b95071b7e87b4eedfcf4ef7e0d",
+  "results": [
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "Erdos943.erdos_943"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "Erdos943.ordered_powerful_pairs"
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "root": "Erdos943.weighted"
+    }
+  ]
+}

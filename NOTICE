@@ -1,0 +1,13 @@
+Erdős #943 research edition
+Original mathematical application and reader edition: Chey Loveday.
+
+The Lean proof invokes OpenAI's sharp higher abc theorem, vendored from
+openai/math commit 0a7d702ba75db81ba09de7600adeefcd637588c1. The upstream
+licence is vendor/openai/LICENSE. The reviewed Lean 4.35.0 changes are
+recorded in vendor/openai/lean435-port.json.
+
+The catalogue definitions and statement use work by the Formal Conjectures
+contributors. See docs/LICENSE-FormalConjectures.txt and docs/sources.md
+for the text, cited source revision and provenance.
+
+Lean, Mathlib and checker implementations remain in their respective projects.

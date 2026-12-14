@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "kind": "render",
+  "role": "main",
+  "pdf_sha256": "9bd5b8f8ac1d7c1db6807637431ea9c337f03b4dba2833e261e706e5e0c61904",
+  "source_sha256": "6a7b7c70140fd86c351b24b4ef79a6fc5f509c884dfc8a992bff20a4f7af29ac",
+  "profile_sha256": "a0831dadca1ba48e0721897d37396defac29096158b358ef03073b97226c9e54",
+  "renderer": "Pandoc 3.9.0 / Tectonic 0.16.9",
+  "status": "PASS",
+  "coverage": "whole-document"
+}

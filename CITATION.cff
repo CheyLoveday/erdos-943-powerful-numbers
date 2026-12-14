@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite the preferred paper title and the versioned source for the edition you use."
+type: software
+version: "1.1.0-preprint"
+title: "Erdős 943: subpower bounds for sums of powerful numbers"
+authors:
+  - family-names: Loveday
+    given-names: Chey
+    affiliation: "Overdog.ai Ltd, Colchester, England"
+repository-code: "https://github.com/CheyLoveday/erdos-943-powerful-numbers"
+abstract: "Research preprint and Lean 4.35.0 development deriving a uniform subpower bound from sharp higher abc."
+preferred-citation:
+  type: generic
+  title: "Subpower bounds for weighted sums of two powerful integers via sharp higher abc"
+  authors:
+    - family-names: Loveday
+      given-names: Chey
+  year: 2026
