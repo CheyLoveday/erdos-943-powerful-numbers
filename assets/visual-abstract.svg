@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">Erdős 943: from an overcrowded fibre to one abc witness</title>
+  <desc id="desc">The weighted powerful-number sum is reduced by the gcd to primitive fractions with one denominator. A worked example at n=100 telescopes the numerators 9 and 16 over 25 into the primitive zero-sum tuple minus 625, 400, 81, 144. The full proof splits residual coefficient products into small and large sectors, counts small sectors by modular slopes, and bounds large pools using a fixed-order telescope, polynomial escape and sharp higher abc. Summing over divisors yields subpower growth. Lean verification is pending.</desc>
+  <defs>
+    <style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#173348}.head{font-size:35px;font-weight:700;fill:#fff}.sub{font-size:19px;fill:#d7e8ee}.label{font-size:18px;font-weight:700;letter-spacing:1.5px;fill:#006b68}.body{font-size:21px}.small{font-size:17px;fill:#425d6e}.eq{font-size:24px;font-weight:700}.white{fill:#fff}.num{font-size:20px;font-weight:700;fill:#fff}.out{font-size:27px;font-weight:700;fill:#fff}</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#537786"/></marker>
+  </defs>
+  <rect width="1200" height="790" rx="20" fill="#f5f8fa"/>
+  <rect width="1200" height="112" rx="20" fill="#173348"/><rect y="90" width="1200" height="22" fill="#173348"/>
+  <text x="36" y="46" class="head">Erdős 943 · One fibre, one abc witness</text>
+  <text x="37" y="80" class="sub">Powerful-number sums  |  Common-denominator amplification  |  Sharp higher abc</text>
+  <rect x="34" y="132" width="542" height="224" rx="13" fill="#fff" stroke="#c6d9e0"/>
+  <text x="54" y="161" class="label">01 / REDUCE TO ONE DENOMINATOR</text>
+  <text x="54" y="194" class="eq">100 = 36 + 64 = 64 + 36</text>
+  <text x="54" y="221" class="small">Illustration: g = 4, D = 25; two ordered splits.</text>
+  <rect x="54" y="240" width="176.4" height="36" rx="4" fill="#006b68"/><rect x="230.4" y="240" width="313.6" height="36" rx="4" fill="#397ba2"/>
+  <text x="142" y="264" class="num" text-anchor="middle">9</text><text x="387" y="264" class="num" text-anchor="middle">16</text>
+  <rect x="54" y="286" width="313.6" height="36" rx="4" fill="#397ba2"/><rect x="367.6" y="286" width="176.4" height="36" rx="4" fill="#006b68"/>
+  <text x="211" y="310" class="num" text-anchor="middle">16</text><text x="456" y="310" class="num" text-anchor="middle">9</text>
+  <path d="M579 244H618" fill="none" stroke="#537786" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="624" y="132" width="542" height="224" rx="13" fill="#fff" stroke="#c6d9e0"/>
+  <text x="644" y="161" class="label">02 / COMBINE SPLITS BY TELESCOPING</text>
+  <text x="644" y="194" class="eq">−625 + 400 + 81 + 144 = 0</text>
+  <text x="644" y="221" class="small">D² = 625; the first and last entries are coprime.</text>
+  <rect x="644" y="240" width="490" height="36" rx="4" fill="#5b7182"/><text x="889" y="264" class="num" text-anchor="middle">−625</text>
+  <rect x="644" y="286" width="313.6" height="36" rx="4" fill="#397ba2"/><rect x="957.6" y="286" width="63.5" height="36" rx="4" fill="#006b68"/><rect x="1021.1" y="286" width="112.9" height="36" rx="4" fill="#477a68"/>
+  <text x="801" y="310" class="num" text-anchor="middle">400</text><text x="989" y="310" class="num" text-anchor="middle">81</text><text x="1077" y="310" class="num" text-anchor="middle">144</text>
+  <text x="600" y="382" class="small" text-anchor="middle">Illustrative two-split identity, not a contradiction. The proof uses fixed order m depending on δ.</text>
+  <text x="36" y="423" class="label">03 / PARTITION EVERY PRIMITIVE FIBRE</text>
+  <text x="36" y="452" class="body">a = cx², D − a = dy²; strip the squares of primes outside S = nuv. Set M = ⌊nᵟ⌋.</text>
+  <rect x="34" y="472" width="542" height="175" rx="13" fill="#edf5fa" stroke="#b3ccd9"/>
+  <text x="54" y="506" class="eq">Small residual: cd ≤ M</text>
+  <text x="54" y="539" class="body">At most M² coefficient pairs.</text>
+  <text x="54" y="569" class="body">Modular slopes inject into ≤ 2τ(D) roots.</text>
+  <text x="54" y="611" class="eq">Count ≤ 2M²τ(D)</text>
+  <rect x="624" y="472" width="542" height="175" rx="13" fill="#e9f4f0" stroke="#b1d0c3"/>
+  <text x="644" y="506" class="eq">Large residual: cd &gt; M</text>
+  <text x="644" y="535" class="body">h(T) ≥ m log D</text>
+  <text x="644" y="560" class="body">r(T) ≤ 3 log n + m(log D − δ/2 log n)</text>
+  <text x="644" y="585" class="small">Grid escape avoids the exceptional polynomial.</text>
+  <text x="644" y="615" class="eq">Sharp higher abc ⇒ count ≤ L(δ)</text>
+  <path d="M305 647V662H895V647" fill="none" stroke="#537786" stroke-width="3"/><path d="M600 662V674" fill="none" stroke="#537786" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="34" y="681" width="1132" height="79" rx="13" fill="#173348"/>
+  <text x="55" y="713" class="out">Sum over g | n:  Rᵤ,ᵥ(n) ≤ τ(n)(L(δ) + 2M²τ(n))</text>
+  <text x="55" y="743" class="sub">Choose δ = ε/5. For every ε &gt; 0, eventually Rᵤ,ᵥ(n) ≤ nᵋ uniformly in positive weights.</text>
+  <text x="36" y="781" class="small" font-size="14">Ordinary deduction using the cited higher-abc theorem · Lean 4.35.0 verification pending at the source baseline.</text>
+</svg>

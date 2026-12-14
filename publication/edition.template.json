@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "edition_id": null,
+  "metadata": {
+    "schema_version": 1,
+    "main_title": "Subpower bounds for weighted sums of two powerful integers via sharp higher abc",
+    "supplement_title": "Verification and reproducibility supplement",
+    "authors": [
+      {
+        "id": "chey-loveday",
+        "name": "Chey Loveday",
+        "affiliation_ids": []
+      }
+    ],
+    "affiliations": [],
+    "main_region": {
+      "page": 1
+    },
+    "supplement_region": {
+      "page": 1
+    }
+  },
+  "documents": {
+    "main": {
+      "path": "paper/E943.pdf",
+      "byte_size": null,
+      "sha256": null,
+      "contents_pages": [],
+      "source": {
+        "path": "paper/MANUSCRIPT.md",
+        "byte_size": null,
+        "sha256": null
+      }
+    },
+    "supplement": {
+      "path": "paper/E943-supplement.pdf",
+      "byte_size": null,
+      "sha256": null,
+      "contents_pages": [],
+      "source": {
+        "path": "paper/SUPPLEMENT.md",
+        "byte_size": null,
+        "sha256": null
+      }
+    }
+  },
+  "profile": {
+    "id": "e943-mathematics-draft-v2",
+    "article_type": "mathematical research note",
+    "stage": "draft",
+    "main": {
+      "abstract": "required",
+      "contents": "optional",
+      "required_sections": [
+        "Introduction and contribution",
+        "Reduce to primitive fractions",
+        "Bound the number of large coefficients",
+        "Count the small coefficients",
+        "Sum and recover the catalogue quantifiers",
+        "Verification, scope and acknowledgements",
+        "References"
+      ]
+    },
+    "supplement": {
+      "abstract": "required",
+      "contents": "optional",
+      "designation": "Verification and reproducibility supplement",
+      "title_relation": "explicit",
+      "required_sections": [
+        "Scope and source identity",
+        "Exact finite arithmetic controls",
+        "Formal correspondence",
+        "Verification and limitations",
+        "Reproduction"
+      ]
+    },
+    "provenance": {
+      "source": "Preparation template; final native inspector contract and exact edition bytes must be checked",
+      "checked_on": "2026-12-14",
+      "interpretation": "Not an inspection result. Fill all missing hashes and byte sizes, final author metadata and edition identity before validation."
+    }
+  }
+}

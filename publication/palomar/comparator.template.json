@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "E943Submission.weighted",
+    "E943Submission.ordered_powerful_pairs",
+    "E943Submission.erdos_943"
+  ],
+  "definition_names": [
+    "Nat.Full",
+    "Nat.Powerful",
+    "E943.pairs",
+    "E943.orderedPairs",
+    "E943.cataloguePairs",
+    "Set.indicatorOne",
+    "AdditiveCombinatorics.sumConv",
+    "AdditiveCombinatorics.sumRep",
+    "E943.rationalRadical",
+    "E943.RationalSharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

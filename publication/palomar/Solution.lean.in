@@ -1,0 +1,35 @@
+module
+
+public import E943
+
+@[expose] public section
+
+/-!
+# Thin alias layer for the frozen substantive proof
+
+This template must be tested on the verified dependency. It does not import Challenge and does not contain a second proof development.
+-/
+
+namespace E943Submission
+
+open AdditiveCombinatorics Nat Filter
+open scoped Asymptotics
+
+/-- Uniform eventual bound for ordered positive powerful representations with positive natural weights. -/
+theorem weighted :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop, ∀ u v : ℕ, 0 < u → 0 < v →
+      ((E943.pairs n u v).card : ℝ) ≤ (n : ℝ)^ε :=
+  Erdos943.weighted
+
+/-- The ordered positive unweighted representation bound. -/
+theorem ordered_powerful_pairs :
+    ∀ ε : ℝ, 0 < ε → ∀ᶠ n : ℕ in atTop,
+      ((E943.orderedPairs n).card : ℝ) ≤ (n : ℝ)^ε :=
+  Erdos943.ordered_powerful_pairs
+
+/-- The literal catalogue conclusion, including natural-number endpoints. -/
+theorem erdos_943 :
+    ∃ (o : ℕ → ℝ), o =o[atTop] (1 : ℕ → ℝ) ∧ ∀ᶠ n in atTop, (sumRep Powerful n) ≤ (n : ℝ)^(o n) :=
+  Erdos943.erdos_943
+
+end E943Submission
